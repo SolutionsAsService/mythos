@@ -14,7 +14,8 @@
     "build": "npm run data && npm run typecheck && vite build && node scripts/prerender.ts"
   },
   "dependencies": {
-    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
     "@fontsource/inter": "^5.3.2",
     "d3-drag": "^3.0.1",
     "d3-force": "^3.0.1",

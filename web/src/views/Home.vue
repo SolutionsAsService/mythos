@@ -33,8 +33,9 @@ const creatorsInfluences = (slug: string) =>
       <g fill="#e8dcc0"><circle v-for="p in ['120,90', '190,140', '240,80', '310,120', '560,300', '610,250', '690,290', '730,210']" :key="p" :cx="p.split(',')[0]" :cy="p.split(',')[1]" r="3" /></g>
     </svg>
     <p class="eyebrow">An atlas of human imagination</p>
-    <h1 class="!text-5xl md:!text-7xl">EVERY STORY HAS AN ORIGIN.</h1>
-    <p class="mx-auto mt-4 max-w-2xl font-serif text-xl">Explore the interconnected mythology, literature, philosophy, and imagination that shaped the worlds we know.</p>
+    <h1 class="hero-title mt-3">EVERY STORY <em>HAS AN ORIGIN.</em></h1>
+    <div class="ornament" aria-hidden="true">◆</div>
+    <p class="mx-auto mt-4 max-w-2xl font-serif text-2xl italic">Explore the interconnected mythology, literature, philosophy, and imagination that shaped the worlds we know.</p>
     <p class="mt-6 flex flex-wrap justify-center gap-3">
       <RouterLink class="btn btn-solid" to="/atlas">EXPLORE THE ATLAS</RouterLink>
       <RouterLink class="btn" to="/discover">DISCOVER A CONNECTION</RouterLink>

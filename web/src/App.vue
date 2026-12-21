@@ -16,10 +16,16 @@ const nav = ['atlas', 'timeline', 'cultures', 'library', 'archetypes', 'creators
   <a href="#main" class="sr-only focus:not-sr-only">Skip to content</a>
   <header class="border-b border-edge">
     <div class="wrap flex flex-wrap items-center gap-x-5 gap-y-2 py-3">
-      <RouterLink to="/" class="font-serif text-2xl font-semibold tracking-wide !text-parchment">Mythos Atlas</RouterLink>
+      <RouterLink to="/" class="wordmark !text-parchment">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+          <g fill="none" stroke="#c9a24b" stroke-width="1.4"><circle cx="16" cy="16" r="14" /><circle cx="16" cy="16" r="10" /><path d="M7.3 21 16 6l8.7 15z" /></g>
+          <g fill="#e8dcc0"><circle cx="16" cy="6" r="2.4" /><circle cx="7.3" cy="21" r="2.4" /><circle cx="24.7" cy="21" r="2.4" /></g>
+        </svg>
+        <span>Mythos <small>Atlas</small></span>
+      </RouterLink>
       <button class="btn ml-auto lg:hidden" :aria-expanded="open" @click="open = !open">Menu</button>
       <nav aria-label="Sections" class="w-full flex-wrap gap-x-4 gap-y-1 text-xs uppercase tracking-widest lg:flex lg:w-auto" :class="open ? 'flex' : 'hidden'">
-        <RouterLink v-for="n in nav" :key="n" :to="`/${n}`" class="!text-mist" active-class="!text-gold">{{ n }}</RouterLink>
+        <RouterLink v-for="n in nav" :key="n" :to="`/${n}`" class="nav-link" active-class="is-active">{{ n }}</RouterLink>
       </nav>
       <SearchBox class="w-full lg:ml-auto lg:w-60" />
     </div>
