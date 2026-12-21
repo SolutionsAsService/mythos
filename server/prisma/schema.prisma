@@ -1,0 +1,147 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ReviewStatus {
+  unreviewed
+  approved
+  rejected
+}
+
+enum Visibility {
+  private
+  public
+}
+
+model Entity {
+  id                 String   @id @default(uuid())
+  slug               String   @unique
+  name               String
+  description        String
+  category           String
+  subcategory        String?
+  originDate         Int?     @map("origin_date")
+  endDate            Int?     @map("end_date")
+  creatorId          String?  @map("creator_id")
+  historicalPeriod   String?  @map("historical_period")
+  geographicalOrigin String?  @map("geographical_origin")
+  culturalContext    String?  @map("cultural_context")
+  tags               String[]
+  metadata           Json     @default("{}")
+  imageUrl           String?  @map("image_url")
+  featured           Boolean  @default(false)
+  createdAt          DateTime @default(now()) @map("created_at")
+  updatedAt          DateTime @updatedAt @map("updated_at")
+
+  creator     Creator?           @relation(fields: [creatorId], references: [id], onDelete: SetNull)
+  outgoing    Relationship[]     @relation("source")
+  incoming    Relationship[]     @relation("target")
+  collections CollectionEntity[]
+
+  @@index([category])
+  @@index([originDate])
+  @@index([name])
+  @@map("entities")
+}
+
+model Relationship {
+  id               String       @id @default(uuid())
+  key              String       @unique
+  sourceEntityId   String       @map("source_entity_id")
+  targetEntityId   String       @map("target_entity_id")
+  relationshipType String       @map("relationship_type")
+  description      String
+  evidenceLevel    String       @map("evidence_level")
+  confidenceScore  Float        @map("confidence_score")
+  historicalPeriod String?      @map("historical_period")
+  sourceReference  String?      @map("source_reference")
+  reviewStatus     ReviewStatus @default(unreviewed) @map("review_status")
+  createdAt        DateTime     @default(now()) @map("created_at")
+
+  source   Entity     @relation("source", fields: [sourceEntityId], references: [id], onDelete: Cascade)
+  target   Entity     @relation("target", fields: [targetEntityId], references: [id], onDelete: Cascade)
+  evidence Evidence[]
+
+  @@index([sourceEntityId])
+  @@index([targetEntityId])
+  @@index([relationshipType])
+  @@index([reviewStatus])
+  @@map("relationships")
+}
+
+model Creator {
+  id          String   @id @default(uuid())
+  slug        String   @unique
+  name        String
+  birthDate   Int?     @map("birth_date")
+  deathDate   Int?     @map("death_date")
+  biography   String?
+  nationality String?
+  professions String[]
+  entities    Entity[]
+
+  @@map("creators")
+}
+
+model Source {
+  id               String     @id
+  title            String
+  author           String
+  publicationDate  Int?       @map("publication_date")
+  sourceType       String     @map("source_type")
+  publisher        String?
+  url              String?
+  isbn             String?
+  description      String?
+  reliabilityNotes String?    @map("reliability_notes")
+  evidence         Evidence[]
+
+  @@map("sources")
+}
+
+model Evidence {
+  id                  String  @id @default(uuid())
+  relationshipId      String  @map("relationship_id")
+  sourceId            String  @map("source_id")
+  evidenceDescription String  @map("evidence_description")
+  quotationReference  String? @map("quotation_reference")
+  pageReference       String? @map("page_reference")
+  evidenceType        String  @map("evidence_type")
+
+  relationship Relationship @relation(fields: [relationshipId], references: [id], onDelete: Cascade)
+  source       Source       @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+
+  @@unique([relationshipId, sourceId])
+  @@map("evidence")
+}
+
+model Collection {
+  id          String             @id @default(uuid())
+  userId      String             @map("user_id")
+  name        String
+  description String             @default("")
+  visibility  Visibility         @default(private)
+  entities    CollectionEntity[]
+
+  @@index([userId])
+  @@map("collections")
+}
+
+model CollectionEntity {
+  collectionId String @map("collection_id")
+  entityId     String @map("entity_id")
+  notes        String @default("")
+  position     Int    @default(0)
+
+  collection Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  entity     Entity     @relation(fields: [entityId], references: [id], onDelete: Cascade)
+
+  @@id([collectionId, entityId])
+  @@map("collection_entities")
+}

@@ -1,0 +1,59 @@
+{
+ "featuredTraditions": ["greek-mythology","norse-mythology","egyptian-mythology","mesopotamian-mythology","hindu-mythology","celtic-mythology"],
+ "featuredUniverses": ["dune","warhammer-40000","star-wars","middle-earth","foundation","hyperion"],
+ "featuredCreators": ["tolkien","shakespeare","frank-herbert","virgil","george-lucas","hp-lovecraft"],
+ "recent": ["hyperion","lord-of-light","sabres-of-paradise","hittite-mythology","three-hearts","berserk"],
+ "questions": [
+  {"q":"What connects Gilgamesh to modern science fiction?","from":"epic-of-gilgamesh","to":"dune","note":"The route runs through shared ancient material and classical epic. It is a chain of links, not one line of influence."},
+  {"q":"How did Norse mythology influence Tolkien?","from":"norse-mythology","to":"tolkien","note":"One of the best documented influences in modern literature: the author says so himself."},
+  {"q":"What does Shakespeare have in common with Game of Thrones?","from":"shakespeare","to":"game-of-thrones","note":"Dynastic war and usurpation. Martin's documented models are chiefly Druon, Tolkien and the Wars of the Roses."},
+  {"q":"What connects Roman imperial history to Warhammer 40,000?","from":"roman-civilisation","to":"warhammer-40000","note":"Mostly visual and verbal borrowing, plus parallels of decline."},
+  {"q":"How did religious messianic traditions influence Dune?","from":"con-messianism","to":"dune","note":"Herbert described the book as a warning about messianic leaders."},
+  {"q":"What are the historical origins of the Jedi?","from":"con-samurai","to":"jedi","note":"Film serials, Japanese cinema and comparative myth all fed the order."},
+  {"q":"How did Lovecraft influence modern cosmic horror?","from":"hp-lovecraft","to":"alien","note":"Partly through Giger's art, partly through the mood of the writing."},
+  {"q":"What connects ancient Greek tragedy to superhero narratives?","from":"con-classical-tragedy","to":"con-superhero","note":"A resemblance critics draw, not a documented line of descent."}
+ ],
+ "trails": [
+  {"id":"rome-to-shakespeare","title":"From a Roman god to the Elizabethan stage","steps":["jupiter","zeus","greek-mythology","roman-mythology","metamorphoses","midsummer-nights-dream","shakespeare"],"summary":"Start with Jupiter, find the Greek god behind the stories, and follow Ovid into Shakespeare."},
+  {"id":"north-to-middle-earth","title":"The northern road to Middle-earth","steps":["germanic-mythology","norse-mythology","poetic-edda","the-hobbit","middle-earth","warhammer-fantasy","warhammer-40000"],"summary":"Eddic names, Tolkien, tabletop war and the far future."},
+  {"id":"desert-prophet","title":"The making of a desert messiah","steps":["islam","dune","paul-atreides","arc-chosen-one","aragorn"],"summary":"Herbert's deliberate sources, then the archetype he questions."},
+  {"id":"empire-falls","title":"Empires that fall","steps":["fall-of-rome","decline-and-fall","foundation","dune","warhammer-40000"],"summary":"From Gibbon to the grim dark future."},
+  {"id":"cave-to-matrix","title":"From the cave to the simulation","steps":["socrates","plato","republic-plato","the-matrix","ghost-in-the-shell"],"summary":"Appearance and reality across 2,400 years."}
+ ],
+ "collectionPresets": [
+  {"name":"Origins of Science Fiction","entities":["frankenstein","twenty-thousand-leagues","war-of-the-worlds","last-and-first-men","foundation"]},
+  {"name":"Roman Influences on Modern Fantasy","entities":["roman-civilisation","aeneid","imperium-of-man","dune-imperium","decline-and-fall"]},
+  {"name":"The Evolution of the Messiah Archetype","entities":["con-messianism","con-mahdi","paul-atreides","arc-chosen-one","darth-vader"]},
+  {"name":"Mythology Behind Warhammer 40K","entities":["warhammer-40000","paradise-lost","dune","michael-moorcock","roman-civilisation"]},
+  {"name":"Ancient Sources of Modern Horror","entities":["gothic-literature","dracula","con-vampire","cthulhu-stories","alien"]}
+ ],
+ "comparisons": [
+  {"title":"Realms of the dead","entities":["greek-underworld","duat","hel-realm","christian-hell","naraka"],"rows":[
+    {"label":"Who goes there","values":["Nearly all the dead","The sun nightly; the dead seeking renewal","Those who die of sickness or age, among others","The unrepentant","Beings whose actions lead there"]},
+    {"label":"Judgement","values":["Developed in some sources, absent in Homer's ordinary shades","Weighing of the heart","No consistent judgement","Divine judgement","Karma rather than a creator's verdict"]},
+    {"label":"Duration","values":["Permanent for most","Cyclical renewal","Until Ragnarök in the narrative","Eternal in traditional teaching","Very long but finite"]},
+    {"label":"Character","values":["Shadowy","Perilous journey","Cold and dreary rather than penal","Punishment and separation","Punishment followed by rebirth"]}
+  ]}
+ ],
+ "mythBuilding": [
+  {"title":"Creation narratives","link":"str-creation"},
+  {"title":"Divine genealogies and succession","link":"str-succession-myth"},
+  {"title":"Cosmological models","link":"con-world-tree"},
+  {"title":"Heroic traditions","link":"arc-hero"},
+  {"title":"Afterlife systems","link":"egyptian-afterlife"},
+  {"title":"Sacred symbols","link":"con-ring-of-power"},
+  {"title":"Flood stories","link":"str-great-flood"},
+  {"title":"Pantheon structures","link":"aesir"}
+ ],
+ "dimensions": ["Cosmology","Religion","Politics","Geography","Species","Languages","Technology","History","Mythology","Social hierarchy"],
+ "worlds": {
+  "dune":["A material universe where spice opens altered awareness","Engineered and syncretic faiths used as tools of rule","Feudal great houses under an emperor, balanced by the Guild","Arrakis and the planets of the Imperium","Humans, adapted in specialised ways; sandworms","Galach, Fremen Chakobsa with Arabic-derived terms","Thinking machines forbidden; human training replaces them","Millennia of history after the Butlerian Jihad","Prophecies deliberately seeded by the Bene Gesserit","Emperor, houses, Guild, Sisterhood, commoners"],
+  "star-wars":["A galaxy bound by the Force, with light and dark","Jedi and Sith traditions around the Force","Republic, Empire and rebellion","Core worlds to the Outer Rim","Many species and droids","Basic and many alien tongues","Hyperdrive, droids, lightsabers","Republic to Empire and back","The Chosen One prophecy","Senate and orders; strong core and rim divide"],
+  "warhammer-40000":["Realspace and the Warp, where belief and emotion have power","State worship of the Emperor; machine cult; Chaos worship","A theocratic bureaucracy at permanent war","A million worlds, poorly connected","Humans, Aeldari, Orks, Necrons, Tyranids and others","High and Low Gothic","Ancient machines kept by ritual","Dark Age, Great Crusade, Heresy, long stagnation","Primarchs as demigods; the Emperor as god","Rigid estates from High Lords to hive labourers"],
+  "middle-earth":["A created world sung into being","A single creator, Eru, with angelic powers; little organised cult","Kingdoms, stewardships and free peoples","Beleriand, Eriador, Rohan, Gondor, Mordor","Elves, Men, Dwarves, Hobbits, Ents, Orcs","Fully developed languages, notably Quenya and Sindarin","Pre-industrial; industry linked to corruption","Ages of the world with long decline","A layered legendarium with in-world transmitters","Lineage and kingship, with humble heroes"],
+  "foundation":["A naturalistic galaxy","Religion used as a political instrument in early Foundation","Declining empire, then rival polities","Trantor and Terminus","Essentially human; robots in linked works","Galactic Standard","Nuclear technology preserved as others forget","A plan spanning a thousand years","The Plan and its founder become legend","Imperial aristocracy, traders, mayors, hidden planners"],
+  "hyperion":["A far future with time anomalies and vast artificial minds","Old faiths persist beside a Shrike cult","A Hegemony linked by instant portals","The WorldWeb and the outlying world Hyperion","Humans, altered Ousters and AIs","A common web English with literary inheritance","Farcasters, AIs, time tides","Old Earth lost before the story","Keats and Chaucer refracted into legend","Web citizens, outworlders, Ousters"],
+  "elder-scrolls":["Aedra and Daedra around the mortal world","Many cults, including the Divines","Empires and provinces","Tamriel","Men, Mer and beast peoples","Several invented scripts and dragon tongue","Magic with pre-gunpowder technology","Eras counted by reigns","Deliberately conflicting in-world accounts","Emperor, nobility, guilds"],
+  "game-of-thrones":["A world of irregular seasons and returning magic","The Seven, old gods, the Red God and others","Contending houses for one throne","Westeros and Essos","Humans, Others, dragons, giants","Common Tongue, Valyrian, Dothraki","Medieval, with lost arts","Conquest and dynastic rebellion","Prophecies of uncertain reliability","Lords, knights, smallfolk"]
+ }
+}

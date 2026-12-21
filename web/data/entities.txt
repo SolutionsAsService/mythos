@@ -1,0 +1,627 @@
+# slug|name|category|start|end|region|tags|description
+# years: negative = BCE. Dates are approximate. Categories: see src/model.ts
+
+# --- mythological and cultural traditions
+greek-mythology|Greek mythology|myt|-800||Greece|ancient,mediterranean|The stories of the Greek-speaking world about gods and heroes, known from epic, hymn, drama, art and later handbooks. It was never a single canon.
+roman-mythology|Roman mythology|myt|-500||Italy|ancient,mediterranean|Roman sacred and foundation stories, combining Italic cults with heavy adoption and reshaping of Greek material.
+norse-mythology|Norse mythology|myt|800||Scandinavia|northern,germanic|Pre-Christian Scandinavian myth, known mainly from Icelandic texts written down after conversion, plus skaldic verse and archaeology.
+germanic-mythology|Germanic mythology|myt|100||Northern Europe|northern,germanic|The wider family of pre-Christian belief among Germanic-speaking peoples, attested only in fragments outside Scandinavia.
+finnish-mythology|Finnish mythology|myt|1000||Finland|northern,oral|Finnish and Karelian oral poetry and belief, much of it collected in the nineteenth century.
+egyptian-mythology|Egyptian mythology|myt|-2600||Egypt|ancient,nile|The gods, cosmogonies and afterlife traditions of ancient Egypt, recorded over some three thousand years with many local variants.
+mesopotamian-mythology|Mesopotamian mythology|myt|-2600||Iraq|ancient,near-east|The shared and changing body of myth from Sumer, Akkad, Babylon and Assyria, preserved on clay tablets.
+sumerian-mythology|Sumerian mythology|myt|-2600||Southern Iraq|ancient,near-east|The oldest written layer of Mesopotamian myth, including Inanna's descent and the poems about Bilgames.
+babylonian-mythology|Babylonian mythology|myt|-1800||Central Iraq|ancient,near-east|Akkadian-language myth centred on Babylon, where Marduk rose to the head of the pantheon.
+celtic-mythology|Celtic mythology|myt|700||Ireland and Britain|northern,oral|A modern grouping of Irish, Welsh and related traditions, written down by Christian-era scribes.
+irish-mythology|Irish mythology|myt|700||Ireland|northern|Medieval Irish narrative cycles: the Mythological, Ulster, Fenian and Kings' cycles.
+welsh-mythology|Welsh mythology|myt|1000||Wales|northern|Medieval Welsh tales, above all those now gathered as the Mabinogion.
+arthurian-legend|Arthurian legend|myt|830||Britain and France|medieval,romance|The growing legend of Arthur and his court, from early Welsh and Latin notices to the French and English romances.
+hindu-mythology|Hindu mythology|myt|-1500||South Asia|south-asia,living|The narrative traditions of Hinduism across the Vedas, epics and Puranas. These are living religious traditions.
+japanese-mythology|Japanese mythology|myt|712||Japan|east-asia,living|Stories of the kami recorded in the Kojiki and Nihon shoki, alongside Buddhist and folk traditions.
+chinese-mythology|Chinese mythology|myt|-500||China|east-asia|Creation, flood-control and culture-hero stories preserved across many texts rather than one epic.
+persian-mythology|Persian mythology|myt|-1000||Iran|ancient,near-east|Iranian mythic history, from Avestan material to the Shahnameh.
+slavic-mythology|Slavic mythology|myt|900||Eastern Europe|northern,fragmentary|Pre-Christian Slavic belief, reconstructed from sparse medieval reports and later folklore.
+aztec-mythology|Aztec (Mexica) mythology|myt|1325||Central Mexico|americas|The cosmology and gods of the Mexica and their neighbours, including the cycle of successive Suns.
+maya-mythology|Maya mythology|myt|-300||Mesoamerica|americas,living|Maya sacred narrative, known from inscriptions, art, codices and colonial-era texts such as the Popol Vuh.
+inuit-mythology|Inuit traditions|myt|1000||Arctic|americas,oral,living|Oral traditions of Inuit communities, which vary considerably between regions.
+polynesian-mythology|Polynesian traditions|myt|800||Pacific|oceania,oral,living|Related but distinct island traditions, including the stories of Maui.
+yoruba-tradition|Yoruba religion and myth|myt|1100||West Africa|africa,oral,living|The orisha traditions of the Yoruba, which also shaped religions across the Atlantic world.
+akan-tradition|Akan traditions|myt|1500||Ghana|africa,oral,living|Akan oral tradition, including the Anansi story cycle.
+haudenosaunee-tradition|Haudenosaunee traditions|myt|1100||Northeastern North America|americas,oral,living|The narratives of the Six Nations, including the story of Sky Woman. They belong to living nations.
+dine-tradition|Diné (Navajo) traditions|myt|1400||Southwestern North America|americas,oral,living|Diné ceremonial narrative, including emergence through earlier worlds.
+hittite-mythology|Hittite mythology|myt|-1600||Anatolia|ancient,near-east|Anatolian myth including Hurrian-derived succession stories of generations of sky gods.
+canaanite-mythology|Canaanite mythology|myt|-1400||Levant|ancient,near-east|The Ugaritic texts about El, Baal and their rivals.
+
+# --- civilisations
+ancient-greece|Ancient Greece|civ|-800|-146|Mediterranean|classical|The Greek city-states and Hellenistic kingdoms.
+roman-civilisation|Ancient Rome|civ|-753|476|Mediterranean|classical,imperium|Rome from its traditional founding through kingdom, republic and western empire.
+ancient-egypt|Ancient Egypt|civ|-3100|-30|Egypt|ancient|The pharaonic state of the Nile valley.
+sumer|Sumer|civ|-3500|-2000|Southern Iraq|ancient|City-states where some of the earliest writing developed.
+babylonia|Babylonia|civ|-1894|-539|Iraq|ancient|The kingdoms ruled from Babylon.
+achaemenid-persia|Achaemenid Persia|civ|-550|-330|Iran|ancient|The first Persian empire.
+medieval-europe|Medieval Europe|civ|500|1500|Europe|medieval,feudal|The societies of Latin Christendom between Rome and the Renaissance.
+islamic-caliphates|The Islamic caliphates|civ|632|1258|West Asia to Iberia|medieval|Successive caliphates and their courts, centres of translation and scholarship.
+byzantine-empire|Byzantine Empire|civ|330|1453|Eastern Mediterranean|medieval,imperium|The continuing Roman state governed from Constantinople.
+bedouin-culture|Bedouin cultures|civ|-800||Arabian deserts|living,desert|Nomadic pastoral Arab communities with strong traditions of oral poetry.
+viking-age-scandinavia|Viking Age Scandinavia|civ|793|1066|Scandinavia|northern|The era of Scandinavian raiding, trade and settlement.
+
+# --- religions
+christianity|Christianity|rel|30||West Asia|living,abrahamic|The religion centred on Jesus, whose scripture and theology shaped much of later European literature.
+judaism|Judaism|rel|-600||Levant|living,abrahamic|The religious tradition of the Jewish people, rooted in the Hebrew Bible and rabbinic interpretation.
+islam|Islam|rel|610||Arabia|living,abrahamic|The religion revealed, in Muslim belief, to Muhammad in the Quran.
+zoroastrianism|Zoroastrianism|rel|-1000||Iran|living|The Iranian religion associated with Zarathustra, marked by a cosmic struggle between truth and falsehood.
+buddhism|Buddhism|rel|-450||South Asia|living|The traditions that follow the teaching of the Buddha on suffering and liberation.
+hinduism|Hinduism|rel|-1500||South Asia|living|A family of religious and philosophical traditions of South Asia.
+shinto|Shinto|rel|700||Japan|living|Japanese practices centred on the kami.
+taoism|Daoism|rel|-400||China|living|Philosophical and religious traditions centred on the Dao.
+catholicism|Catholicism|rel|100||Europe|living|The Christian communion led from Rome.
+sufism|Sufism|rel|750||West Asia|living,mysticism|Islamic mystical traditions.
+
+# --- philosophical and intellectual movements
+presocratic-philosophy|Presocratic philosophy|mov|-600|-400|Greek world|greek|Early Greek attempts to explain nature by general principles.
+greek-philosophy|Ancient Greek philosophy|mov|-600|529|Greek world|greek|The whole philosophical tradition of the Greek world.
+platonism|Platonism|mov|-387||Athens|greek|The tradition following Plato, including the theory of Forms.
+aristotelianism|Aristotelianism|mov|-335||Athens|greek|The tradition following Aristotle.
+stoicism|Stoicism|mov|-300||Athens|greek,roman|A school teaching that virtue suffices and that one should accept what one cannot control.
+epicureanism|Epicureanism|mov|-307||Athens|greek|A materialist school seeking tranquillity through modest pleasure.
+cynicism-ancient|Ancient Cynicism|mov|-400||Athens|greek|A movement rejecting convention in favour of life according to nature.
+skepticism|Ancient Skepticism|mov|-320||Greek world|greek|Schools that suspended judgement about claims to certain knowledge.
+neoplatonism|Neoplatonism|mov|250|600|Roman Empire|late-antique|A late antique reworking of Plato around a single ultimate source.
+gnosticism|Gnosticism|mov|100|400|Eastern Mediterranean|late-antique|A modern label for varied movements stressing saving knowledge and often a flawed creator.
+hermeticism|Hermeticism|mov|100||Roman Egypt|late-antique,occult|Traditions built on writings attributed to Hermes Trismegistus.
+manichaeism|Manichaeism|mov|240|1400|Iran|late-antique|Mani's strongly dualist religion of light and darkness.
+medieval-theology|Medieval theology|mov|500|1500|Europe|medieval|Christian theological thought of the Middle Ages.
+scholasticism|Scholasticism|mov|1100|1500|Europe|medieval|The university method of disputation that joined theology with logic.
+islamic-philosophy|Islamic philosophy|mov|850||West Asia|medieval|Falsafa and related traditions in dialogue with Greek thought.
+confucianism|Confucianism|mov|-500||China|east-asia,living|The ethical and political tradition associated with Confucius.
+legalism|Chinese Legalism|mov|-400|-200|China|east-asia|A school of statecraft based on law, technique and positional power.
+vedanta|Vedanta|mov|800||South Asia|south-asia|Schools of Hindu philosophy interpreting the Upanishads.
+renaissance-humanism|Renaissance humanism|mov|1350|1600|Europe|renaissance|A revival of classical learning centred on language, history and moral philosophy.
+reformation|Protestant Reformation|mov|1517|1648|Europe|renaissance|The break with Rome and the reshaping of Western Christianity.
+enlightenment|Enlightenment philosophy|mov|1650|1800|Europe|enlightenment|Thought emphasising reason, criticism and reform.
+empiricism|Empiricism|mov|1650||Britain|enlightenment|The view that knowledge rests chiefly on experience.
+rationalism|Rationalism|mov|1630||Europe|enlightenment|The view that reason is a primary source of knowledge.
+social-contract|Social contract theory|mov|1650||Europe|political|Accounts of political authority as grounded in agreement.
+republicanism|Classical republicanism|mov|-100||Europe|political|A tradition valuing civic virtue and freedom from domination.
+political-philosophy|Political philosophy|mov|-400||Worldwide|political|Inquiry into authority, justice and the state.
+german-idealism|German Idealism|mov|1781|1840|Germany|modern|The post-Kantian movement culminating in Hegel.
+romanticism-philosophy|Romantic thought|mov|1790|1850|Europe|romantic|A turn to imagination, nature, folk tradition and feeling.
+utilitarianism|Utilitarianism|mov|1789||Britain|modern|The ethics of the greatest overall good.
+marxism|Marxism|mov|1848||Europe|modern,political|Historical materialism and the critique of capitalism.
+darwinism|Darwinian evolution|mov|1859||Britain|science|The theory of evolution by natural selection and its cultural reception.
+positivism|Positivism|mov|1830||France|modern|The doctrine that positive science is the model of knowledge.
+comparative-mythology|Comparative mythology|mov|1850||Europe|scholarship|The scholarly comparison of myths across cultures.
+nihilism|Nihilism|mov|1860||Europe|modern|The denial or collapse of objective meaning and value.
+existentialism|Existentialism|mov|1843||Europe|modern|Philosophy starting from the situation of the existing, choosing individual.
+absurdism|Absurdism|mov|1942||France|modern|Camus's account of the clash between our demand for meaning and a silent world.
+analytical-psychology|Analytical psychology|mov|1913||Switzerland|psychology|Jung's school, including the theory of archetypes.
+psychoanalysis|Psychoanalysis|mov|1896||Austria|psychology|Freud's theory and therapy of unconscious conflict.
+environmentalism|Environmentalism|mov|1960||Worldwide|ecology|The modern movement to protect the natural world.
+ecology|Ecology|mov|1866||Europe|science,ecology|The science of relations between organisms and environments.
+cybernetics|Cybernetics|mov|1948||United States|science,technology|The study of control and communication in animals and machines.
+postmodernism|Postmodern theory|mov|1970||Europe and America|modern|Scepticism toward grand narratives and stable representation.
+imperialism-idea|Imperialism|con|-500||Worldwide|political,empire|The building and justification of rule over other peoples.
+feudalism|Feudalism|con|900|1400|Europe|political|A contested modern term for medieval relations of land, service and loyalty.
+
+# --- art movements
+pre-raphaelites|Pre-Raphaelite Brotherhood|art|1848|1910|Britain|visual,medievalism|Painters who turned to medieval and literary subjects and intense natural detail.
+gothic-literature|Gothic fiction|art|1764|1900|Britain|literary,horror|Fiction of ruins, transgression and the uncanny.
+arts-and-crafts|Arts and Crafts movement|art|1860|1920|Britain|visual,medievalism|A design movement reviving craftsmanship and medieval models.
+gothic-architecture|Gothic architecture|art|1140|1550|Europe|visual|The pointed arches and soaring structures of medieval building.
+surrealism|Surrealism|art|1924|1966|France|visual|Art drawing on dreams and the unconscious.
+cyberpunk-movement|Cyberpunk|art|1980||United States|literary,visual,technology|Science fiction of networks, corporations and altered bodies.
+new-wave-sf|New Wave science fiction|art|1964|1975|Britain and America|literary|A turn toward style, inner experience and social themes.
+japanese-anime|Japanese animation|art|1917||Japan|visual|Japan's animation tradition.
+
+# --- historical events
+trojan-war-history|The question of a historical Troy|evt|-1200||Anatolia|archaeology|Excavation at Hisarlik shows a real city with destructions. It does not show that the epic war happened as told.
+fall-of-rome|Fall of the Western Roman Empire|evt|476||Italy|empire|The end of western imperial rule, a long process conventionally dated to 476.
+roman-republic-end|End of the Roman Republic|evt|-49|-27|Rome|empire,politics|Civil wars, Caesar's dictatorship and the rise of Augustus.
+norman-conquest|Norman Conquest|evt|1066||England|medieval|The conquest that transformed English language and culture.
+crusades|The Crusades|evt|1095|1291|Mediterranean|medieval,religion|Wars launched by Latin Christians, chiefly in the eastern Mediterranean.
+wars-of-the-roses|Wars of the Roses|evt|1455|1487|England|medieval,succession|Dynastic civil wars between Lancaster and York.
+industrial-revolution|Industrial Revolution|evt|1760|1840|Britain|technology|Mechanisation and factory production.
+french-revolution|French Revolution|evt|1789|1799|France|politics|The overthrow of the old regime and its turbulent aftermath.
+world-war-one|First World War|evt|1914|1918|Worldwide|war|Industrialised war that marked a generation of writers.
+world-war-two|Second World War|evt|1939|1945|Worldwide|war|The global war against the Axis powers.
+cold-war|Cold War|evt|1947|1991|Worldwide|politics,technology|The nuclear-armed rivalry of the American and Soviet blocs.
+space-race|Space Race|evt|1957|1975|Worldwide|technology|Superpower competition in spaceflight.
+arab-revolt|Arab Revolt|evt|1916|1918|Arabia and Levant|war,desert|The rising against Ottoman rule, famous in the West through T. E. Lawrence.
+
+# --- deities
+zeus|Zeus|dei|||Greece|olympian|Sky god and king of the Olympians.
+hera|Hera|dei|||Greece|olympian|Queen of the gods, goddess of marriage.
+poseidon|Poseidon|dei|||Greece|olympian|God of the sea and earthquakes.
+athena|Athena|dei|||Greece|olympian|Goddess of skill, wisdom and war.
+ares|Ares|dei|||Greece|olympian|God of the violence of war.
+aphrodite|Aphrodite|dei|||Greece|olympian|Goddess of desire.
+hermes|Hermes|dei|||Greece|olympian,trickster|Messenger, guide of souls and god of cunning.
+hephaestus|Hephaestus|dei|||Greece|olympian|God of fire and metalwork.
+apollo|Apollo|dei|||Greece|olympian|God of prophecy, music and healing.
+dionysus|Dionysus|dei|||Greece|olympian|God of wine, ecstasy and theatre.
+cronus|Cronus|dei|||Greece|titan|Titan who overthrew his father and was overthrown by his son.
+gaia|Gaia|dei|||Greece|primordial|The Earth, one of the first beings in Hesiod.
+uranus|Uranus|dei|||Greece|primordial|The sky, first ruler in Hesiod's succession.
+prometheus|Prometheus|dei|||Greece|titan,trickster|Titan who gave fire to humanity and was punished for it.
+hades|Hades|dei|||Greece|underworld|Ruler of the dead.
+jupiter|Jupiter|dei|||Rome|roman|Chief god of the Roman state, identified with Zeus.
+juno|Juno|dei|||Rome|roman|Roman goddess of the state and of women, identified with Hera.
+neptune|Neptune|dei|||Rome|roman|Roman water and sea god, identified with Poseidon.
+mars|Mars|dei|||Rome|roman|Roman god of war and agriculture, far more honoured than Greek Ares.
+venus|Venus|dei|||Rome|roman|Roman goddess of love, claimed as ancestress of the Julian family.
+mercury|Mercury|dei|||Rome|roman|Roman god of trade, identified with Hermes.
+minerva|Minerva|dei|||Rome|roman|Roman goddess of crafts and wisdom, identified with Athena.
+vulcan|Vulcan|dei|||Rome|roman|Roman fire god, identified with Hephaestus.
+janus|Janus|dei|||Rome|roman|God of doorways and beginnings, with no true Greek counterpart.
+odin|Odin|dei|||Scandinavia|aesir|God of wisdom, poetry, war and the dead, fated to fall at Ragnarök.
+thor|Thor|dei|||Scandinavia|aesir|Thunder god and defender against giants.
+loki|Loki|dei|||Scandinavia|trickster|Shape-changer whose schemes both help and doom the gods.
+freyja|Freyja|dei|||Scandinavia|vanir|Goddess of love, seidr magic and the slain.
+tyr|Tyr|dei|||Scandinavia|aesir|God who gave a hand to bind Fenrir.
+baldr|Baldr|dei|||Scandinavia|aesir,dying-god|The beloved son of Odin whose death foreshadows Ragnarök.
+ra|Ra|dei|||Egypt|solar|Sun god whose daily journey orders the cosmos.
+osiris|Osiris|dei|||Egypt|underworld,dying-god|Murdered king who rules the dead.
+isis|Isis|dei|||Egypt|magic|Goddess of magic and motherhood, later worshipped across the Roman world.
+horus|Horus|dei|||Egypt|kingship|Falcon god of kingship, son of Isis and Osiris.
+set-god|Set|dei|||Egypt|chaos|God of desert, storm and disorder, slayer of Osiris.
+anubis|Anubis|dei|||Egypt|underworld|Jackal god of embalming.
+thoth|Thoth|dei|||Egypt|wisdom|God of writing and reckoning.
+amun|Amun|dei|||Egypt|creator|Hidden god of Thebes who became supreme as Amun-Ra.
+ishtar|Ishtar (Inanna)|dei|||Mesopotamia|love,war|Goddess of love and war.
+marduk|Marduk|dei|||Mesopotamia|creator|Babylon's god, victor over Tiamat.
+tiamat|Tiamat|dei|||Mesopotamia|chaos|Primordial sea, mother of gods and Marduk's adversary.
+dagda|The Dagda|dei|||Ireland|tuatha|A great god of the Tuatha Dé Danann.
+morrigan|The Morrígan|dei|||Ireland|tuatha|Figure of war and prophecy.
+shiva|Shiva|dei|||South Asia|living|A principal deity of Hinduism.
+vishnu|Vishnu|dei|||South Asia|living|The preserver, who descends in avatars.
+amaterasu|Amaterasu|dei|||Japan|kami,living|Sun goddess and imperial ancestress.
+quetzalcoatl|Quetzalcoatl|dei|||Mesoamerica|feathered-serpent|The Feathered Serpent.
+ahura-mazda|Ahura Mazda|dei|||Iran|living|The wise lord of Zoroastrianism.
+
+# --- legendary and fictional-mythic figures
+heracles|Heracles|leg|||Greece|hero|The strongest of Greek heroes, famous for his labours.
+perseus-hero|Perseus|leg|||Greece|hero|Slayer of Medusa.
+theseus|Theseus|leg|||Greece|hero|Athenian hero who killed the Minotaur.
+jason|Jason|leg|||Greece|hero|Leader of the Argonauts.
+achilles|Achilles|leg|||Greece|hero,trojan-war|Central warrior of the Iliad.
+odysseus|Odysseus|leg|||Greece|hero,trojan-war|Resourceful wanderer of the Odyssey.
+orpheus|Orpheus|leg|||Greece|underworld|Singer who descended to recover Eurydice.
+oedipus|Oedipus|leg|||Greece|tragedy|King who fulfilled the prophecy he fled.
+trojan-war|Trojan War|leg|||Greece|epic-cycle|The legendary siege of Troy.
+aeneas|Aeneas|leg|||Rome|foundation|Trojan refugee and ancestor of the Romans.
+romulus-remus|Romulus and Remus|leg|||Rome|foundation|The twins of Rome's foundation story.
+gilgamesh|Gilgamesh|leg|||Mesopotamia|hero|King of Uruk who sought to escape death.
+enkidu|Enkidu|leg|||Mesopotamia|wild-man|Gilgamesh's companion, made from clay.
+utnapishtim|Utnapishtim|leg|||Mesopotamia|flood|Survivor of the flood in the Gilgamesh epic.
+cu-chulainn|Cú Chulainn|leg|||Ireland|hero,ulster|Champion of the Ulster Cycle.
+fomorians|The Fomorians|leg|||Ireland|adversaries|Adversaries of the Tuatha Dé Danann.
+tuatha-de-danann|Tuatha Dé Danann|leg|||Ireland|divine-people|The divine people of medieval Irish narrative.
+king-arthur|King Arthur|leg|||Britain|king|The once and future king of romance.
+merlin|Merlin|leg|||Britain|mentor|Prophet and counsellor of Arthur.
+sigurd|Sigurd / Siegfried|leg|||Northern Europe|dragon-slayer|Dragon slayer of Norse and German tradition.
+fenrir|Fenrir|leg|||Scandinavia|monster|The wolf destined to kill Odin.
+jormungandr|Jörmungandr|leg|||Scandinavia|monster|The world serpent.
+ragnarok|Ragnarök|leg|||Scandinavia|apocalypse|The doom of the gods and renewal of the world.
+yggdrasil|Yggdrasil|leg|||Scandinavia|cosmology|The world tree.
+nine-realms|The Nine Worlds|leg|||Scandinavia|cosmology|The worlds connected by Yggdrasil.
+aesir|Æsir|leg|||Scandinavia|divine-family|The principal family of Norse gods.
+vanir|Vanir|leg|||Scandinavia|divine-family|A second divine family, associated with fertility.
+duat|Duat|leg|||Egypt|underworld|The Egyptian otherworld through which the sun travels by night.
+egyptian-afterlife|Egyptian afterlife traditions|leg|||Egypt|underworld|Judgement, weighing of the heart and the hope of becoming a blessed spirit.
+greek-underworld|Greek underworld|leg|||Greece|underworld|The realm of Hades, mostly shadowy for the ordinary dead.
+hel-realm|Hel|leg|||Scandinavia|underworld|The realm of the dead ruled by Hel; not primarily a place of punishment.
+christian-hell|Christian Hell|leg|||Europe|underworld|The state or place of final separation and punishment in Christian teaching.
+naraka|Naraka|leg|||South Asia|underworld|Buddhist and Hindu hell realms, painful but not eternal.
+great-flood|Flood traditions|leg|||Worldwide|flood|Flood stories from many cultures, some related and many independent.
+sky-woman|Sky Woman|leg|||North America|creation|The Haudenosaunee figure whose fall begins the world on Turtle's back.
+anansi|Anansi|leg|||West Africa|trickster|Spider trickster of Akan story.
+maui|Māui|leg|||Pacific|trickster|Polynesian culture hero who fished up islands.
+rama|Rama|leg|||South Asia|hero,living|Hero of the Ramayana, revered as an avatar of Vishnu.
+beowulf-hero|Beowulf (hero)|leg|||Scandinavia|hero|The monster-slaying hero of the Old English poem.
+faust|Faust|leg|||Germany|bargain|The scholar who bargains with the devil.
+
+# --- historical figures and philosophers
+julius-caesar-person|Julius Caesar|his|-100|-44|Rome|politics|Roman general and dictator.
+augustus|Augustus|his|-63|14|Rome|politics|First Roman emperor.
+te-lawrence|T. E. Lawrence|his|1888|1935|Britain|desert|British officer and writer of the Arab Revolt.
+muhammad-ahmad|Muhammad Ahmad (the Mahdi)|his|1844|1885|Sudan|messianic|Sudanese leader who proclaimed himself Mahdi.
+imam-shamil|Imam Shamil|his|1797|1871|Caucasus|resistance|Leader of Caucasian resistance to Russia.
+socrates|Socrates|phi|-470|-399|Athens|greek|Athenian who practised philosophy by questioning.
+plato|Plato|phi|-428|-348|Athens|greek|Author of the dialogues and founder of the Academy.
+aristotle|Aristotle|phi|-384|-322|Greece|greek|Logician, scientist and author of the Poetics.
+epicurus|Epicurus|phi|-341|-270|Greece|greek|Founder of Epicureanism.
+zeno-citium|Zeno of Citium|phi|-334|-262|Cyprus|greek|Founder of Stoicism.
+seneca|Seneca|phi|-4|65|Rome|stoic,tragedy|Stoic philosopher and tragedian.
+marcus-aurelius|Marcus Aurelius|phi|121|180|Rome|stoic|Emperor and author of the Meditations.
+plotinus|Plotinus|phi|204|270|Roman Egypt|neoplatonist|Founder of Neoplatonism.
+augustine|Augustine of Hippo|phi|354|430|North Africa|theology|Author of the Confessions and City of God.
+boethius|Boethius|phi|477|524|Italy|fortune|Author of The Consolation of Philosophy.
+thomas-aquinas|Thomas Aquinas|phi|1225|1274|Italy|theology|The central scholastic theologian.
+ibn-sina|Ibn Sina (Avicenna)|phi|980|1037|Persia|islamic|Philosopher and physician.
+ibn-rushd|Ibn Rushd (Averroes)|phi|1126|1198|Iberia|islamic|Commentator on Aristotle.
+ibn-khaldun|Ibn Khaldun|phi|1332|1406|North Africa|history|Theorist of the rise and fall of dynasties.
+confucius|Confucius|phi|-551|-479|China|east-asia|Teacher of ritual, humaneness and government.
+laozi|Laozi|phi|-500||China|east-asia|Traditional author of the Daodejing, of uncertain historicity.
+zarathustra|Zarathustra|phi|-1000||Iran|prophet|Prophet of Zoroastrianism; his dates are disputed.
+machiavelli|Niccolò Machiavelli|phi|1469|1527|Italy|politics|Author of The Prince.
+hobbes|Thomas Hobbes|phi|1588|1679|England|politics|Author of Leviathan.
+locke|John Locke|phi|1632|1704|England|politics|Empiricist and theorist of government.
+rousseau|Jean-Jacques Rousseau|phi|1712|1778|Geneva|politics|Author of The Social Contract.
+kant|Immanuel Kant|phi|1724|1804|Prussia|idealism|Author of the three Critiques.
+hegel|G. W. F. Hegel|phi|1770|1831|Germany|idealism|Philosopher of history and spirit.
+schopenhauer|Arthur Schopenhauer|phi|1788|1860|Germany|pessimism|Philosopher of will.
+kierkegaard|Søren Kierkegaard|phi|1813|1855|Denmark|existential|Writer on faith, anxiety and choice.
+marx|Karl Marx|phi|1818|1883|Germany|politics|Critic of political economy.
+nietzsche|Friedrich Nietzsche|phi|1844|1900|Germany|modern|Critic of morality and religion.
+camus|Albert Camus|phi|1913|1960|France|absurd|Novelist and essayist of the absurd.
+jung|Carl Jung|phi|1875|1961|Switzerland|psychology|Founder of analytical psychology.
+freud|Sigmund Freud|phi|1856|1939|Austria|psychology|Founder of psychoanalysis.
+joseph-campbell|Joseph Campbell|phi|1904|1987|United States|myth|Author of The Hero with a Thousand Faces.
+james-frazer|James George Frazer|phi|1854|1941|Britain|myth|Author of The Golden Bough.
+baudrillard|Jean Baudrillard|phi|1929|2007|France|simulation|Theorist of simulation.
+norbert-wiener|Norbert Wiener|phi|1894|1964|United States|technology|Founder of cybernetics.
+alan-watts|Alan Watts|phi|1915|1973|Britain|zen|Popular interpreter of Asian thought.
+
+# --- authors and creators
+homer|Homer|aut|-750||Greece|epic|Name attached to the Iliad and Odyssey; authorship is debated.
+hesiod|Hesiod|aut|-700||Greece|epic|Poet of the Theogony and Works and Days.
+aeschylus|Aeschylus|aut|-525|-456|Athens|tragedy|Early Athenian tragedian.
+sophocles|Sophocles|aut|-496|-406|Athens|tragedy|Author of Oedipus Rex and Antigone.
+euripides|Euripides|aut|-480|-406|Athens|tragedy|Athenian tragedian of Medea and the Bacchae.
+virgil|Virgil|aut|-70|-19|Rome|epic|Author of the Aeneid.
+ovid|Ovid|aut|-43|17|Rome|poetry|Author of the Metamorphoses.
+plutarch|Plutarch|aut|46|119|Greece|biography|Author of the Parallel Lives.
+snorri-sturluson|Snorri Sturluson|aut|1179|1241|Iceland|edda|Icelandic scholar who composed the Prose Edda.
+dante|Dante Alighieri|aut|1265|1321|Italy|epic|Author of the Divine Comedy.
+chaucer|Geoffrey Chaucer|aut|1343|1400|England|poetry|Author of the Canterbury Tales.
+thomas-malory|Thomas Malory|aut|1415|1471|England|romance|Compiler of Le Morte d'Arthur.
+ferdowsi|Ferdowsi|aut|940|1020|Persia|epic|Poet of the Shahnameh.
+shakespeare|William Shakespeare|aut|1564|1616|England|drama|Playwright and poet.
+marlowe|Christopher Marlowe|aut|1564|1593|England|drama|Author of Doctor Faustus.
+milton|John Milton|aut|1608|1674|England|epic|Author of Paradise Lost.
+holinshed|Raphael Holinshed|aut|1525|1580|England|chronicle|Chief compiler of the Chronicles.
+goethe|Johann Wolfgang von Goethe|aut|1749|1832|Germany|drama|Author of Faust.
+edward-gibbon|Edward Gibbon|aut|1737|1794|England|history|Historian of Rome's decline.
+elias-lonnrot|Elias Lönnrot|aut|1802|1884|Finland|folklore|Compiler of the Kalevala.
+mary-shelley|Mary Shelley|aut|1797|1851|England|gothic,sf|Author of Frankenstein.
+edgar-allan-poe|Edgar Allan Poe|aut|1809|1849|United States|gothic|Writer of tales of terror and detection.
+bram-stoker|Bram Stoker|aut|1847|1912|Ireland|gothic|Author of Dracula.
+jules-verne|Jules Verne|aut|1828|1905|France|sf|Author of the Voyages extraordinaires.
+hg-wells|H. G. Wells|aut|1866|1946|England|sf|Author of The War of the Worlds.
+william-morris|William Morris|aut|1834|1896|England|fantasy,medievalism|Designer, socialist and writer of prose romances.
+george-macdonald|George MacDonald|aut|1824|1905|Scotland|fantasy|Pioneer of modern literary fantasy.
+lord-dunsany|Lord Dunsany|aut|1878|1957|Ireland|fantasy|Author of dreamlike invented mythologies.
+robert-e-howard|Robert E. Howard|aut|1906|1936|United States|pulp|Creator of Conan.
+hp-lovecraft|H. P. Lovecraft|aut|1890|1937|United States|horror|Writer of cosmic horror.
+tolkien|J. R. R. Tolkien|aut|1892|1973|England|fantasy,philology|Philologist and creator of Middle-earth.
+cs-lewis|C. S. Lewis|aut|1898|1963|England|fantasy,theology|Scholar and author of Narnia.
+ursula-le-guin|Ursula K. Le Guin|aut|1929|2018|United States|fantasy,sf|Author of Earthsea and The Dispossessed.
+frank-herbert|Frank Herbert|aut|1920|1986|United States|sf|Author of Dune.
+michael-moorcock|Michael Moorcock|aut|1939||England|fantasy|Creator of Elric and editor of New Worlds.
+roger-zelazny|Roger Zelazny|aut|1937|1995|United States|sf,myth|Author who recast mythologies in science fiction.
+isaac-asimov|Isaac Asimov|aut|1920|1992|United States|sf|Author of Foundation and the robot stories.
+arthur-c-clarke|Arthur C. Clarke|aut|1917|2008|England|sf|Author of Childhood's End and 2001.
+philip-k-dick|Philip K. Dick|aut|1928|1982|United States|sf|Writer on reality and personhood.
+grrm|George R. R. Martin|aut|1948||United States|fantasy|Author of A Song of Ice and Fire.
+terry-pratchett|Terry Pratchett|aut|1948|2015|England|fantasy,satire|Author of Discworld.
+neil-gaiman|Neil Gaiman|aut|1960||England|fantasy|Author of American Gods and Sandman.
+dan-simmons|Dan Simmons|aut|1948|2026|United States|sf|Author of the Hyperion Cantos.
+william-gibson|William Gibson|aut|1948||United States|cyberpunk|Author of Neuromancer.
+poul-anderson|Poul Anderson|aut|1926|2001|United States|sf,fantasy|Author of Three Hearts and Three Lions.
+jack-vance|Jack Vance|aut|1916|2013|United States|fantasy|Author of the Dying Earth.
+fritz-leiber|Fritz Leiber|aut|1910|1992|United States|fantasy|Creator of Fafhrd and the Gray Mouser.
+andrzej-sapkowski|Andrzej Sapkowski|aut|1948||Poland|fantasy|Author of the Witcher stories.
+maurice-druon|Maurice Druon|aut|1918|2009|France|historical|Author of The Accursed Kings.
+walter-miller|Walter M. Miller Jr.|aut|1923|1996|United States|sf|Author of A Canticle for Leibowitz.
+john-keats|John Keats|aut|1795|1821|England|poetry|Romantic poet of Hyperion.
+george-lucas|George Lucas|aut|1944||United States|film|Creator of Star Wars.
+akira-kurosawa|Akira Kurosawa|aut|1910|1998|Japan|film|Director of The Hidden Fortress and Seven Samurai.
+ridley-scott|Ridley Scott|aut|1937||England|film|Director of Alien and Blade Runner.
+hr-giger|H. R. Giger|aut|1940|2014|Switzerland|visual|Artist of biomechanical imagery.
+wachowskis|The Wachowskis|aut|1965||United States|film|Directors of The Matrix.
+james-cameron|James Cameron|aut|1954||Canada|film|Director of The Terminator.
+gene-roddenberry|Gene Roddenberry|aut|1921|1991|United States|tv|Creator of Star Trek.
+ronald-d-moore|Ronald D. Moore|aut|1964||United States|tv|Developer of the reimagined Battlestar Galactica.
+gary-gygax|Gary Gygax|aut|1938|2008|United States|games|Co-creator of Dungeons & Dragons.
+ed-greenwood|Ed Greenwood|aut|1959||Canada|games|Creator of the Forgotten Realms.
+rick-priestley|Rick Priestley|aut|1959||England|games|Lead designer of the first Warhammer 40,000 rules.
+hidetaka-miyazaki|Hidetaka Miyazaki|aut|1974||Japan|games|Director of Dark Souls and Elden Ring.
+shigeru-miyamoto|Shigeru Miyamoto|aut|1952||Japan|games|Creator of The Legend of Zelda.
+
+# --- literary works
+epic-of-gilgamesh|Epic of Gilgamesh|wrk|-1800|-1100|Mesopotamia|epic|Akkadian epic of friendship, mortality and wisdom, built on older Sumerian poems.
+enuma-elish|Enuma Elish|wrk|-1100||Babylon|creation|Babylonian poem of creation exalting Marduk; its date of composition is debated.
+atrahasis|Atrahasis|wrk|-1700||Mesopotamia|flood|Akkadian poem of human creation and the flood.
+book-of-genesis|Genesis|wrk|-500||Levant|scripture|First book of the Hebrew Bible, including creation and flood.
+bible|The Bible|wrk|-500|100|Levant|scripture|The Jewish and Christian scriptures.
+quran|The Quran|wrk|610|632|Arabia|scripture|The scripture of Islam.
+upanishads|Upanishads|wrk|-700||South Asia|scripture|Philosophical texts at the end of the Vedic corpus.
+rigveda|Rigveda|wrk|-1500|-1000|South Asia|scripture,oral|The oldest Vedic collection of hymns, transmitted orally.
+mahabharata|Mahabharata|wrk|-400|400|South Asia|epic|Vast Sanskrit epic of a dynastic war, containing the Bhagavad Gita.
+ramayana|Ramayana|wrk|-500|100|South Asia|epic|Sanskrit epic of Rama's exile and return.
+iliad|The Iliad|wrk|-750||Greece|epic|Epic of Achilles' anger.
+odyssey|The Odyssey|wrk|-725||Greece|epic|Epic of Odysseus' return.
+theogony|Theogony|wrk|-700||Greece|genealogy|Hesiod's account of the origins and succession of the gods.
+oresteia|The Oresteia|wrk|-458||Athens|tragedy|Aeschylus' trilogy of vengeance and justice.
+oedipus-rex|Oedipus Rex|wrk|-429||Athens|tragedy|Sophocles' tragedy of discovery.
+poetics|Poetics|wrk|-335||Athens|theory|Aristotle's analysis of tragedy.
+republic-plato|Republic|wrk|-375||Athens|philosophy|Plato's dialogue on justice.
+aeneid|The Aeneid|wrk|-19||Rome|epic|Virgil's epic of Rome's Trojan origins.
+metamorphoses|Metamorphoses|wrk|8||Rome|poetry|Ovid's poem of transformations, the great channel of classical myth to later Europe.
+parallel-lives|Parallel Lives|wrk|100||Greece|biography|Plutarch's paired biographies.
+beowulf|Beowulf|wrk|700|1000|England|epic|Old English poem; its date is debated.
+poetic-edda|Poetic Edda|wrk|1270||Iceland|edda|Collection of Old Norse mythological and heroic poems, older than its manuscript.
+prose-edda|Prose Edda|wrk|1220||Iceland|edda|Snorri's handbook of myth and poetics.
+volsunga-saga|Völsunga saga|wrk|1270||Iceland|saga|Prose saga of Sigurd and the Volsungs.
+nibelungenlied|Nibelungenlied|wrk|1200||Germany|epic|Middle High German epic of Siegfried.
+tain|Táin Bó Cúailnge|wrk|700|1100|Ireland|ulster|The central tale of the Ulster Cycle.
+lebor-gabala|Lebor Gabála Érenn|wrk|1050||Ireland|pseudo-history|The Book of Invasions, a medieval learned history of Ireland.
+mabinogion|The Mabinogion|wrk|1100|1400|Wales|tales|Medieval Welsh prose tales.
+kalevala|Kalevala|wrk|1849||Finland|epic|Lönnrot's epic compiled from oral poetry.
+popol-vuh|Popol Vuh|wrk|1550||Guatemala|creation|K'iche' Maya account of creation and hero twins.
+kojiki|Kojiki|wrk|712||Japan|chronicle|The oldest surviving Japanese chronicle.
+shahnameh|Shahnameh|wrk|1010||Persia|epic|Ferdowsi's Book of Kings.
+one-thousand-nights|One Thousand and One Nights|wrk|900|1700|West Asia|tales|A collection that grew over centuries in Arabic.
+song-of-roland|Song of Roland|wrk|1100||France|chanson|Old French epic of loyalty and defeat.
+historia-regum|History of the Kings of Britain|wrk|1136||Britain|pseudo-history|Geoffrey of Monmouth's influential account of Arthur.
+divine-comedy|The Divine Comedy|wrk|1321||Italy|epic|Dante's journey through Hell, Purgatory and Paradise.
+canterbury-tales|The Canterbury Tales|wrk|1400||England|tales|Chaucer's pilgrims exchanging stories.
+le-morte-darthur|Le Morte d'Arthur|wrk|1485||England|romance|Malory's Arthurian compilation, printed by Caxton.
+consolation-philosophy|The Consolation of Philosophy|wrk|524||Italy|philosophy|Boethius on fortune and providence.
+city-of-god|City of God|wrk|426||North Africa|theology|Augustine on two cities.
+the-prince|The Prince|wrk|1532||Italy|politics|Machiavelli on acquiring and keeping rule.
+leviathan|Leviathan|wrk|1651||England|politics|Hobbes on sovereignty.
+holinshed-chronicles|Holinshed's Chronicles|wrk|1577||England|chronicle|Histories of England, Scotland and Ireland.
+doctor-faustus|Doctor Faustus|wrk|1592||England|drama|Marlowe's tragedy of the bargain.
+faust-goethe|Faust|wrk|1808|1832|Germany|drama|Goethe's two-part drama.
+paradise-lost|Paradise Lost|wrk|1667||England|epic|Milton's epic of the Fall.
+decline-and-fall|Decline and Fall of the Roman Empire|wrk|1776|1789|England|history|Gibbon's history.
+hamlet|Hamlet|wrk|1601||England|tragedy,revenge|The prince of Denmark and the demand for revenge.
+macbeth|Macbeth|wrk|1606||England|tragedy,ambition|A usurper destroyed by ambition and prophecy.
+king-lear|King Lear|wrk|1606||England|tragedy|A king who divides his kingdom.
+othello|Othello|wrk|1604||England|tragedy,jealousy|Jealousy engineered by Iago.
+julius-caesar-play|Julius Caesar|wrk|1599||England|roman,tragedy|Conspiracy, assassination and its consequences.
+romeo-and-juliet|Romeo and Juliet|wrk|1595||England|tragedy|Lovers caught in a feud.
+tempest|The Tempest|wrk|1611||England|romance|Magic, exile and forgiveness on an island.
+midsummer-nights-dream|A Midsummer Night's Dream|wrk|1595||England|comedy|Lovers, players and fairies.
+richard-iii|Richard III|wrk|1593||England|history,usurper|The rise and fall of a usurper.
+henry-v|Henry V|wrk|1599||England|history|War and kingship.
+golden-bough|The Golden Bough|wrk|1890||Britain|myth|Frazer's comparative study of ritual and kingship.
+hero-thousand-faces|The Hero with a Thousand Faces|wrk|1949||United States|myth|Campbell's model of a common heroic pattern, influential and much disputed.
+frankenstein|Frankenstein|wrk|1818||England|gothic,sf|A creator abandons his creature.
+dracula|Dracula|wrk|1897||England|gothic|The vampire novel that set the modern image.
+war-of-the-worlds|The War of the Worlds|wrk|1898||England|sf|Martian invasion of England.
+time-machine|The Time Machine|wrk|1895||England|sf|A journey to humanity's divided future.
+twenty-thousand-leagues|Twenty Thousand Leagues Under the Seas|wrk|1870||France|sf|Captain Nemo and the Nautilus.
+last-and-first-men|Last and First Men|wrk|1930||England|sf|Stapledon's history of future humanity.
+cthulhu-stories|The Call of Cthulhu|wrk|1928||United States|horror|The key tale of Lovecraft's cosmic horror.
+mountains-of-madness|At the Mountains of Madness|wrk|1936||United States|horror|An Antarctic expedition finds an ancient civilisation.
+the-hobbit|The Hobbit|wrk|1937||England|fantasy|Bilbo's journey there and back.
+lord-of-the-rings|The Lord of the Rings|wrk|1954|1955|England|fantasy|The War of the Ring.
+silmarillion|The Silmarillion|wrk|1977||England|fantasy|The elder legends of Middle-earth.
+narnia|The Chronicles of Narnia|wrk|1950|1956|England|fantasy,allegory|Seven children's fantasies with Christian themes.
+earthsea|Earthsea|wrk|1968||United States|fantasy|Le Guin's archipelago of true names.
+canticle-leibowitz|A Canticle for Leibowitz|wrk|1959||United States|sf|Monks preserve knowledge after nuclear war.
+childhoods-end|Childhood's End|wrk|1953||England|sf|Alien overlords and human transcendence.
+do-androids-dream|Do Androids Dream of Electric Sheep?|wrk|1968||United States|sf|Bounty hunting androids and the question of empathy.
+lord-of-light|Lord of Light|wrk|1967||United States|sf,myth|Colonists rule as Hindu gods until challenged by a Buddha-like rebel.
+american-gods|American Gods|wrk|2001||United States|fantasy,myth|Old gods in modern America.
+neuromancer|Neuromancer|wrk|1984||United States|cyberpunk|A hacker, an artificial intelligence and cyberspace.
+seven-pillars|Seven Pillars of Wisdom|wrk|1922||Britain|memoir,desert|Lawrence's account of the Arab Revolt.
+sabres-of-paradise|The Sabres of Paradise|wrk|1960||Britain|history|Lesley Blanch's history of Shamil and the Caucasus wars.
+accursed-kings|The Accursed Kings|wrk|1955|1977|France|historical|Druon's novels of the French royal succession.
+dying-earth|The Dying Earth|wrk|1950||United States|fantasy|Vance's tales under a failing sun.
+three-hearts|Three Hearts and Three Lions|wrk|1961||United States|fantasy|Anderson's novel of Law against Chaos.
+king-of-elflands-daughter|The King of Elfland's Daughter|wrk|1924||Ireland|fantasy|Dunsany's romance of the fields we know and Elfland.
+
+# --- films, television, games
+hidden-fortress|The Hidden Fortress|flm|1958||Japan|adventure|Kurosawa's escort adventure.
+metropolis|Metropolis|flm|1927||Germany|sf|Lang's city of rulers and workers.
+forbidden-planet|Forbidden Planet|flm|1956||United States|sf|A space-age variation on The Tempest.
+ran|Ran|flm|1985||Japan|adaptation|Kurosawa's King Lear in sixteenth-century Japan.
+throne-of-blood|Throne of Blood|flm|1957||Japan|adaptation|Kurosawa's Macbeth in feudal Japan.
+lion-king|The Lion King|flm|1994||United States|animation|A prince, a murdered king and a usurping uncle.
+o-brother|O Brother, Where Art Thou?|flm|2000||United States|comedy|A Depression-era riff on the Odyssey.
+blade-runner|Blade Runner|flm|1982||United States|sf,noir|Replicants in a future Los Angeles.
+ghost-in-the-shell|Ghost in the Shell|flm|1995||Japan|anime,cyberpunk|Identity and the networked body.
+marvel-thor|Marvel's Thor|flm|1962||United States|superhero|The comics and film character drawn from the Norse god.
+flash-gordon|Flash Gordon|tv|1934||United States|serial|The space-opera comic strip and film serial.
+doctor-who|Doctor Who|tv|1963||Britain|sf|Long-running British time-travel series.
+sandman|The Sandman|tv|1989||United States|comics,myth|Gaiman's comic of Dream and the world's mythologies, later adapted for television.
+game-of-thrones-tv|Game of Thrones|tv|2011|2019|United States|fantasy|Television adaptation of Martin's novels.
+dnd|Dungeons & Dragons|gam|1974||United States|rpg|The first commercial tabletop role-playing game.
+warhammer-fantasy|Warhammer Fantasy|uni|1983||England|wargame|Games Workshop's grim fantasy setting.
+baldurs-gate|Baldur's Gate|gam|1998||Canada|rpg|Computer role-playing games set in the Forgotten Realms.
+fighting-fantasy|Fighting Fantasy|gam|1982||Britain|gamebook|Interactive gamebooks by Steve Jackson and Ian Livingstone.
+berserk|Berserk|wrk|1989||Japan|manga,dark-fantasy|Kentaro Miura's dark fantasy manga.
+
+# --- fictional universes
+dune|Dune|uni|1965||United States|sf,desert,messiah|Herbert's saga of a desert planet, a precious spice and the danger of saviours.
+star-wars|Star Wars|uni|1977||United States|sf,space-opera|Lucas's galaxy of Jedi, Sith, republic and empire.
+warhammer-40000|Warhammer 40,000|uni|1987||England|sf,grimdark,imperium|A far-future setting of a decaying human Imperium at endless war.
+middle-earth|Middle-earth|uni|1937||England|fantasy|Tolkien's legendarium.
+elder-scrolls|The Elder Scrolls|uni|1994||United States|fantasy,rpg|Bethesda's world of Tamriel.
+game-of-thrones|A Song of Ice and Fire|uni|1996||United States|fantasy,politics|Martin's war for a throne, adapted as Game of Thrones.
+foundation|Foundation|uni|1942||United States|sf,empire|Asimov's saga of a galactic empire's fall.
+hyperion|Hyperion Cantos|uni|1989||United States|sf|Simmons's far future of pilgrims and the Shrike.
+witcher|The Witcher|uni|1986||Poland|fantasy|A monster hunter in a morally tangled world.
+conan|Conan|uni|1932||United States|sword-and-sorcery|Howard's barbarian in the Hyborian Age.
+the-matrix|The Matrix|uni|1999||United States|sf,cyberpunk|Humanity inside a simulated world.
+alien|Alien|uni|1979||United States|sf,horror|A lethal organism and the company that wants it.
+mass-effect|Mass Effect|uni|2007||Canada|sf,rpg|A galaxy facing a cyclical extinction.
+destiny|Destiny|uni|2014||United States|sf,fps|Guardians revived to defend a fallen golden age.
+battlestar-galactica|Battlestar Galactica|uni|1978||United States|sf,tv|Human refugees fleeing their machine enemies.
+star-trek|Star Trek|uni|1966||United States|sf,tv|Exploration under a united Federation.
+halo|Halo|uni|2001||United States|sf,fps|Humanity against an alien religious alliance.
+expanse|The Expanse|uni|2011||United States|sf,politics|Conflict across a colonised solar system.
+stargate|Stargate|uni|1994||United States|sf,myth|Ancient gods revealed as alien impostors.
+babylon-5|Babylon 5|uni|1993||United States|sf,tv|A diplomatic station amid ancient powers.
+cyberpunk-2020|Cyberpunk (game setting)|uni|1988||United States|cyberpunk,rpg|Mike Pondsmith's tabletop setting and its sequels.
+blade-runner-universe|Blade Runner universe|uni|1982||United States|sf|The films and works around replicants.
+terminator|Terminator|uni|1984||United States|sf|War with a self-aware machine system.
+warframe|Warframe|uni|2013||Canada|sf,game|Warriors awakened in a far-future solar system.
+forgotten-realms|Forgotten Realms|uni|1987||Canada|fantasy,dnd|A flagship Dungeons & Dragons world.
+dragon-age|Dragon Age|uni|2009||Canada|fantasy,rpg|BioWare's world of Thedas.
+warcraft|Warcraft|uni|1994||United States|fantasy,rts|Blizzard's world of Azeroth.
+diablo|Diablo|uni|1996||United States|fantasy,horror|War between High Heavens and Burning Hells.
+dark-souls|Dark Souls|uni|2011||Japan|dark-fantasy,rpg|A dying age of fire.
+elden-ring|Elden Ring|uni|2022||Japan|dark-fantasy,rpg|A shattered order in the Lands Between.
+final-fantasy|Final Fantasy|uni|1987||Japan|rpg|A series of distinct worlds with recurring motifs.
+zelda|The Legend of Zelda|uni|1986||Japan|adventure|A hero, a princess and a recurring evil.
+castlevania|Castlevania|uni|1986||Japan|gothic,game|A family of vampire hunters against Dracula.
+god-of-war|God of War|uni|2005||United States|myth,game|A warrior's violent passage through Greek and Norse myth.
+discworld|Discworld|uni|1983||England|fantasy,satire|Pratchett's flat world carried by elephants and a turtle.
+
+# --- fictional characters and in-world elements
+arrakis|Arrakis|chr|||Dune|setting,desert|The desert planet and only source of the spice.
+fremen|Fremen|chr|||Dune|people,desert|The desert people of Arrakis.
+bene-gesserit|Bene Gesserit|chr|||Dune|order|A sisterhood of political and genetic planners.
+spacing-guild|Spacing Guild|chr|||Dune|order|Monopolists of interstellar travel.
+landsraad|Landsraad|chr|||Dune|politics|The assembly of great noble houses.
+dune-imperium|Padishah Imperium|chr|||Dune|imperium,politics|The feudal interstellar empire of Dune.
+butlerian-jihad|Butlerian Jihad|chr|||Dune|history,technology|The in-world crusade against thinking machines.
+kwisatz-haderach|Kwisatz Haderach|chr|||Dune|messiah|The engineered figure with vastly extended awareness.
+prescience|Prescience|chr|||Dune|fate|Sight of possible futures.
+paul-atreides|Paul Atreides|chr|||Dune|messiah|The heir who becomes a prophet and cannot stop the holy war.
+leto-ii|Leto II, the God Emperor|chr|||Dune|tyrant|The near-immortal ruler of God Emperor of Dune.
+jedi|Jedi|chr|||Star Wars|order|Guardians trained in the Force.
+sith|Sith|chr|||Star Wars|order|Their dark-side adversaries.
+the-force|The Force|chr|||Star Wars|metaphysics|The energy field that binds living things.
+old-republic|The Old Republic|chr|||Star Wars|politics|The republic before the Empire.
+galactic-empire-sw|Galactic Empire (Star Wars)|chr|||Star Wars|imperium,politics|Palpatine's authoritarian regime.
+mandalorians|Mandalorians|chr|||Star Wars|warriors|A warrior culture.
+skywalker-saga|Skywalker saga|chr|||Star Wars|family|The nine-episode family story.
+expanded-universe|Expanded Universe (Legends)|chr|||Star Wars|canon|Novels, comics and games outside the films, rebranded Legends in 2014.
+imperium-of-man|Imperium of Man|chr|||Warhammer 40,000|imperium,politics|A vast, theocratic and decaying human state.
+emperor-of-mankind|Emperor of Mankind|chr|||Warhammer 40,000|god-king|The entombed ruler worshipped as a god.
+primarchs|Primarchs|chr|||Warhammer 40,000|demigods|The Emperor's engineered sons.
+space-marines|Space Marines|chr|||Warhammer 40,000|warrior-monks|Genetically enhanced warrior orders.
+chaos-gods|Chaos Gods|chr|||Warhammer 40,000|chaos|Powers of the Warp fed by mortal emotion.
+chaos-factions|Forces of Chaos|chr|||Warhammer 40,000|chaos|Traitor legions, cultists and daemons.
+aeldari|Aeldari (Eldar)|chr|||Warhammer 40,000|xenos|An ancient people living after their fall.
+necrons|Necrons|chr|||Warhammer 40,000|xenos,machine|Deathless machine dynasties.
+orks|Orks|chr|||Warhammer 40,000|xenos|A boisterous warlike species.
+tyranids|Tyranids|chr|||Warhammer 40,000|xenos|A devouring hive swarm.
+adeptus-mechanicus|Adeptus Mechanicus|chr|||Warhammer 40,000|technology,religion|A machine cult guarding technology as sacred mystery.
+horus-heresy|Horus Heresy|chr|||Warhammer 40,000|civil-war|The great rebellion led by the favoured son.
+the-warp|The Warp|chr|||Warhammer 40,000|metaphysics|A psychic dimension used for travel.
+great-crusade|The Great Crusade|chr|||Warhammer 40,000|empire|The Emperor's campaign to reunite humanity.
+psychohistory|Psychohistory|chr|||Foundation|science|The statistical prediction of mass history.
+galactic-empire-foundation|Galactic Empire (Foundation)|chr|||Foundation|imperium|The declining empire of Trantor.
+second-foundation|Second Foundation|chr|||Foundation|order|Hidden guardians of the Plan.
+shrike|The Shrike|chr|||Hyperion|monster|A metal figure associated with the Time Tombs.
+hegemony|Hegemony of Man|chr|||Hyperion|politics|The human interstellar polity.
+technocore|TechnoCore|chr|||Hyperion|ai|A civilisation of artificial intelligences.
+time-tombs|Time Tombs|chr|||Hyperion|mystery|Structures moving backward in time.
+elric|Elric of Melniboné|chr|||Moorcock|fallen-king|The doomed emperor who wields a soul-drinking sword.
+aragorn|Aragorn|chr|||Middle-earth|king|The heir whose return restores the kingship.
+gandalf|Gandalf|chr|||Middle-earth|mentor|Wizard and counsellor.
+darth-vader|Darth Vader|chr|||Star Wars|fallen|A fallen knight eventually redeemed.
+batman|Batman|chr|||DC Comics|superhero|The vigilante shaped by loss.
+
+# --- archetypes (character)
+arc-hero|The Hero|arc|||Worldwide|character|One who faces ordeal on behalf of others or for glory.
+arc-antihero|The Antihero|arc|||Worldwide|character|A protagonist lacking conventional heroic virtues.
+arc-trickster|The Trickster|arc|||Worldwide|character|A rule-breaker whose cunning creates and destroys.
+arc-mentor|The Wise Mentor|arc|||Worldwide|character|A guide who equips the protagonist.
+arc-tyrant|The Tyrant|arc|||Worldwide|character|A ruler who holds power for himself.
+arc-usurper|The Usurper|arc|||Worldwide|character|One who seizes a throne that is not theirs.
+arc-fallen-king|The Fallen King|arc|||Worldwide|character|A ruler brought down by fate, fault or betrayal.
+arc-chosen-one|The Chosen One|arc|||Worldwide|character|A figure marked out to decide events.
+arc-sacrificial-hero|The Sacrificial Hero|arc|||Worldwide|character|One who saves others by giving up self.
+arc-immortal|The Immortal|arc|||Worldwide|character|A being outside ordinary death, or seeking to be.
+arc-prophet|The Prophet|arc|||Worldwide|character|A voice claiming knowledge from beyond.
+arc-wanderer|The Wanderer|arc|||Worldwide|character|One who travels without settled home.
+arc-outcast|The Outcast|arc|||Worldwide|character|One excluded from the community.
+arc-rebel|The Rebel|arc|||Worldwide|character|One who defies established authority.
+arc-traitor|The Traitor|arc|||Worldwide|character|One who breaks a bond of trust.
+arc-guardian|The Guardian|arc|||Worldwide|character|One who protects a threshold or people.
+arc-dying-god|The Dying God|arc|||Worldwide|character|A divine figure who dies; Frazer's broad grouping is now widely questioned.
+
+# --- narrative structures
+str-heros-journey|The Hero's Journey|arc|||Worldwide|structure|Campbell's departure, initiation and return.
+str-tragic-fall|The Tragic Fall|arc|||Worldwide|structure|A great figure's descent into ruin.
+str-revenge|The Revenge Story|arc|||Worldwide|structure|A wrong answered by vengeance and its cost.
+str-founding-myth|The Founding Myth|arc|||Worldwide|structure|A story explaining a people's or city's beginning.
+str-apocalypse|The Apocalypse|arc|||Worldwide|structure|The end of a world, often revealing its meaning.
+str-great-flood|The Great Flood|arc|||Worldwide|structure|A deluge that destroys and restarts humanity.
+str-descent|Descent into the Underworld|arc|||Worldwide|structure|A journey to the dead and, sometimes, back.
+str-return-of-king|Return of the King|arc|||Worldwide|structure|A rightful ruler's restoration.
+str-prophecy|The Chosen One Prophecy|arc|||Worldwide|structure|A foretelling that shapes those who hear it.
+str-usurper-rise|The Usurper's Rise|arc|||Worldwide|structure|The seizure of power and what follows.
+str-cycle-of-ages|The Cycle of Ages|arc|||Worldwide|structure|History as recurring or declining ages.
+str-last-stand|The Last Stand|arc|||Worldwide|structure|Defence without hope of survival.
+str-frame-tale|The Frame Tale|arc|||Worldwide|structure|Stories told within a story.
+str-succession-myth|Divine Succession|arc|||Worldwide|structure|Generations of gods overthrowing one another.
+str-creation|Creation Narrative|arc|||Worldwide|structure|An account of how the world began.
+str-dragon-slaying|Combat with the Dragon or Sea|arc|||Worldwide|structure|A champion's victory over a monster of chaos.
+
+# --- themes
+thm-order-chaos|Order versus Chaos|arc|||Worldwide|theme|The struggle to hold a structured world against dissolution.
+thm-civilisation-wilderness|Civilisation versus Wilderness|arc|||Worldwide|theme|The boundary between city and wild.
+thm-mortality|Mortality versus Immortality|arc|||Worldwide|theme|The wish to outlast death.
+thm-fate|Free Will versus Destiny|arc|||Worldwide|theme|Whether choice matters against what is foretold.
+thm-power-corruption|Power and Corruption|arc|||Worldwide|theme|What rule does to rulers.
+thm-religious-authority|Religious Authority|arc|||Worldwide|theme|Who may speak for the sacred.
+thm-empire-rebellion|Empire and Rebellion|arc|||Worldwide|theme|Central power and those who resist it.
+thm-creation-destruction|Creation and Destruction|arc|||Worldwide|theme|Making and unmaking as linked acts.
+thm-redemption|Sacrifice and Redemption|arc|||Worldwide|theme|Loss that restores.
+thm-humanity-technology|Humanity versus Technology|arc|||Worldwide|theme|What our machines do to us.
+thm-evil|The Nature of Evil|arc|||Worldwide|theme|Where evil comes from and what it is.
+thm-ambition|Ambition|arc|||Worldwide|theme|The drive to rise and its price.
+thm-betrayal|Betrayal|arc|||Worldwide|theme|Broken loyalty.
+thm-revenge|Revenge|arc|||Worldwide|theme|Retaliation and justice.
+thm-madness|Madness|arc|||Worldwide|theme|The mind breaking or seeing otherwise.
+thm-jealousy|Jealousy|arc|||Worldwide|theme|Possessive suspicion.
+thm-legitimacy|Political Legitimacy|arc|||Worldwide|theme|What entitles anyone to rule.
+thm-moral-corruption|Moral Corruption|arc|||Worldwide|theme|The decay of conscience.
+thm-tragic-hero|Tragic Heroism|arc|||Worldwide|theme|Greatness joined to ruin.
+thm-exile|Exile and Return|arc|||Worldwide|theme|Loss of home and the way back.
+thm-friendship|Friendship and Loyalty|arc|||Worldwide|theme|Bonds that hold under ordeal.
+thm-knowledge|Forbidden Knowledge|arc|||Worldwide|theme|Knowing what costs too much to know.
+thm-simulation|Appearance and Reality|arc|||Worldwide|theme|Doubt about whether the world is what it seems.
+thm-personhood|Personhood and the Made Mind|arc|||Worldwide|theme|Whether a created being is a someone.
+thm-ecology|Ecology and Stewardship|arc|||Worldwide|theme|People as part of living systems.
+thm-decline|Decline and Fall|arc|||Worldwide|theme|The decay of great orders and what survives.
+thm-cosmic-insignificance|Cosmic Insignificance|arc|||Worldwide|theme|Humanity as negligible in an indifferent universe.
+
+# --- concepts and symbols
+con-world-tree|World Tree|con|||Worldwide|symbol|A tree joining the levels of the cosmos.
+con-ring-of-power|The Ring of Power|con|||Northern Europe|symbol|A ring that confers power and brings ruin.
+con-broken-sword|The Reforged Sword|con|||Northern Europe|symbol|A broken blade remade for an heir.
+con-messianism|Messianic Expectation|con|||West Asia|religion|Hope for an anointed or guided deliverer, understood differently across traditions.
+con-mahdi|The Mahdi|con|||West Asia|religion|The rightly guided one of Islamic eschatology.
+con-jihad|Jihad|con|||West Asia|religion|Striving in the path of God, with spiritual and military senses.
+con-imperium|Imperium|con|-500||Rome|imperium,politics|The Roman legal power of command; later a word for empire.
+con-god-king|Sacred Kingship|con|||Worldwide|politics,religion|Rule presented as divine.
+con-mandate|Mandate of Heaven|con|-1046||China|politics|The idea that Heaven grants and withdraws the right to rule.
+con-fortune-wheel|Wheel of Fortune|con|||Europe|symbol,fate|The turning that raises and topples the great.
+con-dualism|Cosmic Dualism|con|||Worldwide|metaphysics|Reality as a contest of two principles.
+con-law-chaos|Law and Chaos|con|||Fantasy|metaphysics|The alignment axis of modern fantasy.
+con-secondary-world|Secondary World|con|1939||England|theory|Tolkien's term for a coherent invented world.
+con-cosmic-horror|Cosmic Horror|con|1920||United States|genre|Dread at an indifferent and incomprehensible universe.
+con-space-opera|Space Opera|con|1941||United States|genre|Large-scale adventure among the stars.
+con-sword-sorcery|Sword and Sorcery|con|1961||United States|genre|Action fantasy of individual adventurers; named by Fritz Leiber.
+con-high-fantasy|Modern Fantasy|con|1954||Worldwide|genre|The mass genre of invented worlds after Tolkien.
+con-science-fiction|Science Fiction|con|1818||Worldwide|genre|Fiction exploring imagined science and its consequences.
+con-superhero|Superhero Narrative|con|1938||United States|genre|Stories of costumed protectors with exceptional powers.
+con-robot|Robots and Artificial People|con|1920||Worldwide|technology|Made beings from automata to androids.
+con-monomyth-critique|Critiques of the Monomyth|con|1949||Worldwide|scholarship|Objections that a single pattern flattens different traditions.
+con-orientalism|Orientalism|con|1978||Worldwide|scholarship|Said's account of how the West represented "the East".
+con-zen|Zen|con|600||East Asia|religion|The meditative Buddhist school.
+con-samurai|Samurai and Bushido|con|1185||Japan|culture|The warrior class and its later idealised code.
+con-knighthood|Chivalry|con|1100||Europe|culture|The ideals attached to medieval knighthood.
+con-monasticism|Monastic and Military Orders|con|500||Europe|institution|Disciplined sworn communities.
+con-true-name|Power of True Names|con|||Worldwide|magic|Knowing a name as holding its bearer.
+con-vampire|The Vampire|con|1700||Europe|folklore|The blood-drinking undead of folklore and fiction.
+con-fair-folk|Elves and Fair Folk|con|||Northern Europe|folklore|Otherworldly peoples of northern tradition.
+english-folklore|English folklore|con|||England|folklore|Fairies, ghosts and seasonal custom.
+con-classical-tragedy|Classical Tragedy|con|-500||Greece|drama|The tragic drama of Athens and Rome and its theory.
+con-oracle|The Oracle|con|||Worldwide|symbol,fate|A place or voice through which hidden knowledge is sought.
+con-labyrinth|The Labyrinth|con|||Greece|symbol|A structure built to confuse, with something at its centre.
+con-holy-grail|The Holy Grail|con|1180||Europe|symbol,romance|The sacred vessel of Arthurian romance.
+con-dragon|The Dragon|con|||Worldwide|symbol|Serpentine monsters and powers whose meaning differs greatly between traditions.
+con-golden-age|The Golden Age|con|||Greece|symbol|An imagined earlier time of ease from which the world has fallen.
+con-sacred-mountain|The Sacred Mountain|con|||Worldwide|symbol|A mountain as meeting place of heaven and earth.
+con-double|The Double|con|||Worldwide|symbol|A second self that mirrors or opposes.
+con-quest|The Quest|con|||Worldwide|structure|A journey for an object or goal.
+con-covenant|Covenant|con|||Levant|religion|A binding agreement, central in biblical religion.

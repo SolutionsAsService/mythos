@@ -1,0 +1,66 @@
+# id|title|author|year|type|publisher|reliability notes
+hesiod-theogony|Theogony|Hesiod|-700|primary|Perseus Digital Library|Ancient text.
+homer-iliad|Iliad|Homer|-750|primary|Perseus Digital Library|Ancient text.
+virgil-aeneid|Aeneid|Virgil|-19|primary|Perseus Digital Library|Ancient text.
+ovid-met|Metamorphoses|Ovid|8|primary|Perseus Digital Library|Ancient text.
+livy|History of Rome, book 1|Livy|-27|primary|Perseus Digital Library|Records Roman foundation tradition, not verified history.
+plato-republic|Republic|Plato|-375|primary|Perseus Digital Library|Ancient text.
+aristotle-poetics|Poetics|Aristotle|-335|primary|Perseus Digital Library|Ancient text.
+snorri-edda|Edda (Prose Edda)|Snorri Sturluson|1220|primary|Everyman / Penguin translations|Christian-era compilation of older myth.
+west-helicon|The East Face of Helicon|M. L. West|1997|scholarship|Clarendon Press|Major study of West Asian elements in Greek literature.
+burkert-orientalizing|The Orientalizing Revolution|Walter Burkert|1992|scholarship|Harvard University Press|Standard study.
+burkert-religion|Greek Religion|Walter Burkert|1985|scholarship|Harvard University Press|Standard study.
+beard-religions|Religions of Rome|Mary Beard, John North, Simon Price|1998|scholarship|Cambridge University Press|Standard study.
+george-gilgamesh|The Babylonian Gilgamesh Epic|Andrew George|2003|scholarship|Oxford University Press|Critical edition.
+dalley|Myths from Mesopotamia|Stephanie Dalley|1989|scholarship|Oxford University Press|Translations with commentary.
+lindow|Norse Mythology: A Guide|John Lindow|2001|scholarship|Oxford University Press|Reference work.
+koch-celtic|Celtic Culture: A Historical Encyclopedia|John T. Koch (ed.)|2006|reference|ABC-CLIO|Reference work.
+pinch-egypt|Egyptian Mythology: A Guide|Geraldine Pinch|2002|scholarship|Oxford University Press|Reference work.
+sep|Stanford Encyclopedia of Philosophy|various|1995|reference|Stanford University|Peer-reviewed; consult the relevant entry.
+bullough|Narrative and Dramatic Sources of Shakespeare|Geoffrey Bullough|1957|scholarship|Routledge|Standard source collection, eight volumes.
+north-plutarch|Plutarch's Lives, Englished|Thomas North|1579|primary|Vautroullier|The translation Shakespeare used.
+tolkien-letters|The Letters of J. R. R. Tolkien|J. R. R. Tolkien, ed. H. Carpenter|1981|author|Allen & Unwin|Author's own statements.
+tolkien-fairy|On Fairy-Stories|J. R. R. Tolkien|1947|author|Oxford University Press|Author's essay.
+tolkien-monsters|Beowulf: The Monsters and the Critics|J. R. R. Tolkien|1936|author|British Academy|Author's lecture.
+carpenter|J. R. R. Tolkien: A Biography|Humphrey Carpenter|1977|biography|Allen & Unwin|Authorised biography.
+shippey|The Road to Middle-earth|Tom Shippey|1982|scholarship|Allen & Unwin|Major source study.
+lewis-surprised|Surprised by Joy|C. S. Lewis|1955|author|Geoffrey Bles|Memoir.
+herbert-mcnelly|Interview with Willis E. McNelly|Frank Herbert|1969|interview|recorded interview|Author's own statements.
+herbert-genesis|Dune Genesis|Frank Herbert|1980|author|Omni magazine|Author's retrospective essay.
+brian-herbert|Dreamer of Dune|Brian Herbert|2003|biography|Tor|Biography by the author's son.
+collins-sabres|The secret history of Dune|Will Collins|2017|journalism|Los Angeles Review of Books|Traces borrowings from Blanch.
+lucas-moyers|The Mythology of Star Wars (with Bill Moyers)|George Lucas|1999|interview|Films for the Humanities|Creator's own statements.
+rinzler|The Making of Star Wars|J. W. Rinzler|2007|scholarship|Del Rey|Documentary production history.
+asimov-memoir|In Memory Yet Green|Isaac Asimov|1979|author|Doubleday|Autobiography.
+dick-bladerunner|Future Noir: The Making of Blade Runner|Paul M. Sammon|1996|scholarship|HarperPrism|Production history.
+lovecraft-supernatural|Supernatural Horror in Literature|H. P. Lovecraft|1927|author|The Recluse|Author's survey of influences.
+joshi|I Am Providence|S. T. Joshi|2010|biography|Hippocampus Press|Standard biography.
+howard-letters|Collected Letters of Robert E. Howard|Robert E. Howard|2007|author|Robert E. Howard Foundation|Author's statements.
+howard-hyborian|The Hyborian Age|Robert E. Howard|1936|author|The Phantagraph|Author's world essay.
+moorcock-wizardry|Wizardry and Wild Romance|Michael Moorcock|1987|author|Gollancz|Author's criticism.
+martin-interviews|Published interviews on sources of A Song of Ice and Fire|George R. R. Martin|2013|interview|various, including The Guardian|Includes his foreword to Druon's The Iron King.
+gygax-appendix-n|Appendix N, Dungeon Masters Guide|Gary Gygax|1979|author|TSR|The designer's own reading list.
+peterson|Playing at the World|Jon Peterson|2012|scholarship|Unreason Press|History of role-playing games.
+priestley-interviews|Published interviews on the origins of Warhammer 40,000|Rick Priestley|2015|interview|including Unplugged Games|Designer's recollections.
+wh40k-rt|Warhammer 40,000: Rogue Trader|Rick Priestley|1987|primary|Games Workshop|The first rulebook.
+simmons-hyperion|Hyperion|Dan Simmons|1989|primary|Doubleday|The novel's own structure and allusions.
+alien-making|The Book of Alien|Paul Scanlon and Michael Gross|1979|scholarship|Heavy Metal|Production history.
+matrix-making|The Art of The Matrix|Spencer Lamm (ed.)|2000|production|Newmarket Press|Production materials.
+gibson-interview|The Art of Fiction No. 211|William Gibson|2011|interview|The Paris Review|Author's statements.
+miyazaki-interviews|Published interviews with Hidetaka Miyazaki|Hidetaka Miyazaki|2015|interview|including The Guardian|Creator's statements.
+miyamoto-interviews|Published interviews on the origin of Zelda|Shigeru Miyamoto|2003|interview|various|Creator's statements.
+sapkowski-interviews|Published interviews and essays|Andrzej Sapkowski|1993|author|including Nowa Fantastyka|Author's statements.
+moore-bsg|Battlestar Galactica production commentary|Ronald D. Moore|2005|interview|Syfy podcasts|Developer's statements.
+roddenberry-hornblower|The Making of Star Trek|Stephen Whitfield and Gene Roddenberry|1968|production|Ballantine|Contemporary production account.
+gaiman-intro|Author interviews and introductions|Neil Gaiman|2002|interview|various|Author's statements.
+zelazny-light|Lord of Light|Roger Zelazny|1967|primary|Doubleday|The novel's own use of myth.
+campbell-hero|The Hero with a Thousand Faces|Joseph Campbell|1949|scholarship|Pantheon|Influential but contested comparative method.
+frazer-bough|The Golden Bough|James George Frazer|1890|scholarship|Macmillan|Historically influential; methods now rejected by most specialists.
+jung-archetypes|The Archetypes and the Collective Unconscious|C. G. Jung|1959|scholarship|Princeton University Press|Psychological theory, not historical evidence.
+cambridge-arthur|The Cambridge Companion to the Arthurian Legend|Elizabeth Archibald and Ad Putter (eds)|2009|scholarship|Cambridge University Press|Scholarly survey.
+kurosawa-richie|The Films of Akira Kurosawa|Donald Richie|1965|scholarship|University of California Press|Standard study.
+bethesda-kirkbride|Developer interviews on The Elder Scrolls|Bethesda developers|2004|interview|various|Creator statements.
+bioware-hudson|Developer interviews on Mass Effect|Casey Hudson and BioWare|2007|interview|various|Creator statements.
+oed-imperium|Oxford Classical Dictionary|Simon Hornblower et al.|2012|reference|Oxford University Press|Reference work.
+dante-comedy|Divine Comedy|Dante Alighieri|1321|primary|various editions|The poem itself names and follows its models.
+shelley-frankenstein|Frankenstein; or, The Modern Prometheus|Mary Shelley|1818|primary|Lackington|The novel's own title, epigraph and allusions.

@@ -1,0 +1,9 @@
+web
+server
+docs
+design
+CLAUDE.md
+README.md
+Dockerfile
+docker-compose.yml
+.env.example

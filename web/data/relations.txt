@@ -1,0 +1,620 @@
+# sources|type|targets|evidence|sourceIds|description
+# The source of a link is the earlier or influencing side. Comma lists expand to one link per pair.
+# types: di direct influence, hd historical descendance, ca cultural adaptation, ss shared source,
+#        tp thematic parallel, as archetypal similarity, ph philosophical, va visual, sc speculative,
+#        po part of / belongs to, cr created or wrote
+# evidence: w well documented, s strongly supported, p plausible, i interpretive, x speculative
+
+# ===== authorship =====
+homer|cr|iliad,odyssey|p||Traditionally attributed; authorship is debated.
+hesiod|cr|theogony|s||Attributed to Hesiod, who names himself in the poem.
+aeschylus|cr|oresteia|w||Author.
+sophocles|cr|oedipus-rex|w||Author.
+aristotle|cr|poetics|w||Author.
+plato|cr|republic-plato|w||Author.
+virgil|cr|aeneid|w||Author.
+ovid|cr|metamorphoses|w||Author.
+plutarch|cr|parallel-lives|w||Author.
+snorri-sturluson|cr|prose-edda|s|snorri-edda|Attributed to Snorri in an early manuscript.
+ferdowsi|cr|shahnameh|w||Author.
+dante|cr|divine-comedy|w||Author.
+chaucer|cr|canterbury-tales|w||Author.
+thomas-malory|cr|le-morte-darthur|w||Compiler and author.
+elias-lonnrot|cr|kalevala|w||Compiled and shaped the text from oral poetry.
+augustine|cr|city-of-god|w||Author.
+boethius|cr|consolation-philosophy|w||Author.
+machiavelli|cr|the-prince|w||Author.
+hobbes|cr|leviathan|w||Author.
+holinshed|cr|holinshed-chronicles|s||Chief compiler among several.
+shakespeare|cr|hamlet,macbeth,king-lear,othello,julius-caesar-play,romeo-and-juliet,tempest,midsummer-nights-dream,richard-iii,henry-v|w||Author.
+marlowe|cr|doctor-faustus|w||Author.
+goethe|cr|faust-goethe|w||Author.
+milton|cr|paradise-lost|w||Author.
+edward-gibbon|cr|decline-and-fall|w||Author.
+james-frazer|cr|golden-bough|w||Author.
+joseph-campbell|cr|hero-thousand-faces|w||Author.
+mary-shelley|cr|frankenstein|w||Author.
+bram-stoker|cr|dracula|w||Author.
+hg-wells|cr|war-of-the-worlds,time-machine|w||Author.
+jules-verne|cr|twenty-thousand-leagues|w||Author.
+hp-lovecraft|cr|cthulhu-stories,mountains-of-madness|w||Author.
+tolkien|cr|the-hobbit,lord-of-the-rings,silmarillion,middle-earth|w||Author; The Silmarillion was edited for publication by Christopher Tolkien.
+cs-lewis|cr|narnia|w||Author.
+ursula-le-guin|cr|earthsea|w||Author.
+walter-miller|cr|canticle-leibowitz|w||Author.
+arthur-c-clarke|cr|childhoods-end|w||Author.
+philip-k-dick|cr|do-androids-dream|w||Author.
+roger-zelazny|cr|lord-of-light|w||Author.
+neil-gaiman|cr|american-gods,sandman|w||Author.
+william-gibson|cr|neuromancer|w||Author.
+te-lawrence|cr|seven-pillars|w||Author.
+jack-vance|cr|dying-earth|w||Author.
+poul-anderson|cr|three-hearts|w||Author.
+lord-dunsany|cr|king-of-elflands-daughter|w||Author.
+maurice-druon|cr|accursed-kings|w||Author.
+frank-herbert|cr|dune|w||Author.
+george-lucas|cr|star-wars|w||Creator.
+isaac-asimov|cr|foundation|w||Author.
+dan-simmons|cr|hyperion|w||Author.
+grrm|cr|game-of-thrones|w||Author.
+andrzej-sapkowski|cr|witcher|w||Author.
+robert-e-howard|cr|conan|w||Author.
+terry-pratchett|cr|discworld|w||Author.
+michael-moorcock|cr|elric|w||Author.
+rick-priestley|cr|warhammer-40000|w|wh40k-rt|Lead designer of the first edition, with colleagues at Games Workshop.
+wachowskis|cr|the-matrix|w||Writers and directors.
+ridley-scott|cr|alien,blade-runner|w||Director, within large collaborative productions.
+james-cameron|cr|terminator|w||Director and co-writer.
+gene-roddenberry|cr|star-trek|w||Creator.
+ronald-d-moore|cr|battlestar-galactica|w||Developer of the 2003 to 2009 version; the 1978 original was created by Glen A. Larson.
+akira-kurosawa|cr|hidden-fortress,ran,throne-of-blood|w||Director.
+gary-gygax|cr|dnd|w|peterson|Co-creator with Dave Arneson.
+ed-greenwood|cr|forgotten-realms|w||Creator.
+hidetaka-miyazaki|cr|dark-souls,elden-ring|w||Director, with FromSoftware teams.
+shigeru-miyamoto|cr|zelda|w||Co-creator with Takashi Tezuka.
+seneca|po|stoicism|w||Stoic writer.
+marcus-aurelius,zeno-citium|po|stoicism|w||Stoic.
+epicurus|po|epicureanism|w||Founder.
+plato|po|platonism|w||Founding figure.
+socrates,plato,aristotle|po|greek-philosophy|w||Central figure of the tradition.
+aristotle|po|aristotelianism|w||Founding figure.
+plotinus|po|neoplatonism|w||Founding figure.
+augustine,thomas-aquinas,boethius|po|medieval-theology|w||Major theological writer of the period.
+thomas-aquinas|po|scholasticism|w||Major scholastic.
+ibn-sina,ibn-rushd|po|islamic-philosophy|w||Major philosopher of the tradition.
+confucius|po|confucianism|w||Founding teacher.
+laozi|po|taoism|p||Traditional founder; historicity uncertain.
+zarathustra|po|zoroastrianism|s||Prophet of the tradition.
+locke|po|empiricism|w||Major empiricist.
+hobbes,locke,rousseau|po|social-contract|w||Major contract theorist.
+rousseau,kant,locke|po|enlightenment|w||Major Enlightenment thinker.
+kant,hegel|po|german-idealism|s||Central to the movement or its starting point.
+kierkegaard,nietzsche|po|existentialism|s||Usually read as a forerunner.
+camus|po|absurdism|w||Principal author.
+marx|po|marxism|w||Founder.
+jung|po|analytical-psychology|w||Founder.
+freud|po|psychoanalysis|w||Founder.
+norbert-wiener|po|cybernetics|w||Founder.
+joseph-campbell,james-frazer|po|comparative-mythology|w||Major popular comparativist.
+machiavelli,hobbes|po|political-philosophy|w||Major political thinker.
+
+# ===== membership =====
+zeus,hera,poseidon,athena,ares,aphrodite,hermes,hephaestus,apollo,dionysus,hades,cronus,gaia,uranus,prometheus|po|greek-mythology|w|burkert-religion|Figure of Greek myth and cult.
+heracles,perseus-hero,theseus,jason,achilles,odysseus,orpheus,oedipus,trojan-war,greek-underworld|po|greek-mythology|w||Part of the Greek mythic repertoire.
+jupiter,juno,neptune,mars,venus,mercury,minerva,vulcan,janus,aeneas,romulus-remus|po|roman-mythology|w|beard-religions|Figure of Roman religion or foundation story.
+odin,thor,loki,freyja,tyr,baldr,fenrir,jormungandr,ragnarok,yggdrasil,nine-realms,aesir,vanir,hel-realm|po|norse-mythology|w|lindow|Figure or concept of Norse myth.
+sigurd|po|germanic-mythology|w|lindow|Hero shared across Germanic traditions.
+ra,osiris,isis,horus,set-god,anubis,thoth,amun,duat,egyptian-afterlife|po|egyptian-mythology|w|pinch-egypt|Figure or concept of Egyptian myth.
+ishtar,marduk,tiamat,gilgamesh,enkidu,utnapishtim|po|mesopotamian-mythology|w|dalley|Figure of Mesopotamian myth.
+sumerian-mythology,babylonian-mythology|po|mesopotamian-mythology|w|dalley|A strand within Mesopotamian tradition.
+irish-mythology,welsh-mythology|po|celtic-mythology|s|koch-celtic|Grouped under the modern category of Celtic.
+dagda,morrigan,cu-chulainn,fomorians,tuatha-de-danann|po|irish-mythology|w|koch-celtic|Figure of medieval Irish narrative.
+shiva,vishnu,rama|po|hindu-mythology|w||Figure of Hindu tradition.
+amaterasu|po|japanese-mythology|w||Central figure of the Kojiki.
+quetzalcoatl|po|aztec-mythology|w||Deity of central Mexico.
+ahura-mazda|po|zoroastrianism|w||Supreme deity.
+sky-woman|po|haudenosaunee-tradition|w||Figure of the creation narrative.
+anansi|po|akan-tradition|w||Trickster of Akan story.
+maui|po|polynesian-mythology|w||Culture hero.
+naraka|po|buddhism|w||Cosmological realm.
+christian-hell|po|christianity|w||Doctrine of the tradition.
+con-mahdi,con-jihad|po|islam|w||Concept within Islamic thought.
+sufism|po|islam|w||Mystical traditions within Islam.
+catholicism|po|christianity|w||Branch of Christianity.
+vedanta|po|hinduism|w||School of Hindu philosophy.
+con-zen|po|buddhism|w||School of Buddhism.
+arrakis,fremen,bene-gesserit,spacing-guild,landsraad,dune-imperium,butlerian-jihad,kwisatz-haderach,prescience,paul-atreides,leto-ii|po|dune|w||Element of Herbert's setting.
+jedi,sith,the-force,old-republic,galactic-empire-sw,mandalorians,skywalker-saga,expanded-universe,darth-vader|po|star-wars|w||Element of the franchise.
+imperium-of-man,emperor-of-mankind,primarchs,space-marines,chaos-gods,chaos-factions,aeldari,necrons,orks,tyranids,adeptus-mechanicus,horus-heresy,the-warp,great-crusade|po|warhammer-40000|w||Element of the setting.
+psychohistory,galactic-empire-foundation,second-foundation|po|foundation|w||Element of the series.
+shrike,hegemony,technocore,time-tombs|po|hyperion|w||Element of the Cantos.
+aragorn,gandalf|po|middle-earth|w||Character of the legendarium.
+the-hobbit,lord-of-the-rings,silmarillion|po|middle-earth|w||Book of the legendarium.
+game-of-thrones-tv|ca|game-of-thrones|p||Television adaptation of the novels.
+blade-runner|po|blade-runner-universe|w||Founding film.
+baldurs-gate|po|forgotten-realms|w||Set in the Realms.
+forgotten-realms|po|dnd|w||Official campaign setting.
+king-arthur,merlin|po|arthurian-legend|w|cambridge-arthur|Central figure of the legend.
+
+# ===== ancient descendance and adaptation =====
+greek-mythology|ca|roman-mythology|w|beard-religions,ovid-met|Roman writers and cult adopted and reshaped Greek myth, while Italic elements remained.
+zeus|ca|jupiter|w|beard-religions|Jupiter was an Italic sky god in his own right, later identified with Zeus and given his myths.
+hera|ca|juno|w|beard-religions|Identification of two deities with separate origins.
+poseidon|ca|neptune|w|beard-religions|Neptune took on Poseidon's sea mythology.
+ares|ca|mars|s|beard-religions|Identified, but Mars had a far larger civic role than Ares.
+aphrodite|ca|venus|w|beard-religions,virgil-aeneid|Venus took on Aphrodite's myths and became ancestress of Rome.
+hermes|ca|mercury|w|beard-religions|Identification in Roman religion.
+athena|ca|minerva|w|beard-religions|Identification in Roman religion.
+hephaestus|ca|vulcan|w|beard-religions|Identification in Roman religion.
+zeus|ss|jupiter|s|burkert-religion|Both names descend from a reconstructed Indo-European sky father.
+greek-mythology|ss|roman-mythology,norse-mythology,hindu-mythology,persian-mythology|p|burkert-religion|Indo-European languages share some divine names and motifs; how much myth is inherited is debated.
+mesopotamian-mythology|hd|greek-mythology|s|west-helicon,burkert-orientalizing|Scholars have documented West Asian motifs in early Greek poetry.
+hittite-mythology|hd|theogony|s|west-helicon|The succession of sky gods closely resembles Hurro-Hittite myth and is widely thought to derive from that milieu.
+epic-of-gilgamesh|sc|iliad,odyssey|p|west-helicon|West argues for influence on Homer; the route and extent remain debated.
+canaanite-mythology|hd|judaism|p||Hebrew poetry shares imagery with Ugaritic texts.
+sumerian-mythology|hd|babylonian-mythology|w|dalley|Babylonian literature inherited and reworked Sumerian material.
+sumerian-mythology|hd|epic-of-gilgamesh|w|george-gilgamesh|The Akkadian epic draws on older Sumerian Bilgames poems.
+atrahasis|hd|epic-of-gilgamesh|w|george-gilgamesh,dalley|The flood account of tablet XI draws on the Atrahasis tradition.
+atrahasis|ss|book-of-genesis|s|dalley,george-gilgamesh|The Genesis flood shares a West Asian flood tradition with the Mesopotamian accounts.
+epic-of-gilgamesh|ss|book-of-genesis|s|george-gilgamesh|Close parallels in the flood narrative point to a shared tradition rather than proven direct copying.
+enuma-elish|tp|book-of-genesis|s|dalley|Both open with primordial waters; their theologies differ sharply.
+enuma-elish|po|babylonian-mythology|w|dalley|Babylonian poem.
+judaism|hd|christianity|p||Christianity emerged within Second Temple Judaism.
+judaism|hd|islam|p||Islamic scripture retells many figures of the Hebrew Bible within its own theology.
+christianity|hd|islam|p||The Quran engages with and reinterprets Christian figures and claims.
+book-of-genesis|po|bible|w||Book of the Bible.
+greek-mythology|hd|theogony,iliad,odyssey,oresteia,oedipus-rex|w|burkert-religion|Draws on traditional Greek myth.
+trojan-war-history|sc|trojan-war|p||A real city lies behind the setting; the legendary war itself is unconfirmed.
+trojan-war|po|iliad|w|homer-iliad|The epic narrates part of the war.
+iliad,odyssey|di|aeneid|w|virgil-aeneid|Virgil openly models his epic on Homer.
+greek-mythology,roman-mythology|hd|aeneid,metamorphoses|w|virgil-aeneid,ovid-met|The poem is built from this material.
+theogony|di|metamorphoses|p|ovid-met|Ovid's cosmogony stands in a tradition that includes Hesiod.
+aeneid|di|divine-comedy|w|dante-comedy|Dante makes Virgil his guide and names him as his master.
+metamorphoses|di|divine-comedy,canterbury-tales,midsummer-nights-dream,romeo-and-juliet,tempest|s|bullough,ovid-met|Ovid was a standard source; episodes and allusions are traceable.
+parallel-lives|di|julius-caesar-play|w|bullough,north-plutarch|Shakespeare followed North's translation closely.
+julius-caesar-person|hd|julius-caesar-play|w|bullough|The play dramatises the historical assassination.
+roman-republic-end|hd|julius-caesar-play|w|bullough|Its historical setting.
+holinshed-chronicles|di|macbeth,king-lear,richard-iii,henry-v|w|bullough|A principal source for the plot.
+plutarch|po|ancient-greece|w||Greek writer under Roman rule.
+seneca|di|hamlet,macbeth,richard-iii|s|bullough|Senecan revenge tragedy shaped Elizabethan conventions.
+oresteia|tp|hamlet|i||A son and a mother after a father's murder; no direct dependence is established.
+oedipus-rex|tp|macbeth|i||Prophecy and self-discovery, handled very differently.
+doctor-faustus|di|macbeth|p|bullough|Verbal and structural echoes are often noted.
+chaucer|di|midsummer-nights-dream|s|bullough|The Theseus frame draws on The Knight's Tale.
+english-folklore|di|midsummer-nights-dream,macbeth|s|bullough|Fairy and witch lore of the period.
+the-prince|sc|richard-iii,macbeth|x||The stage "Machiavel" was a caricature; direct reading by Shakespeare is not established.
+renaissance-humanism|ph|hamlet,julius-caesar-play,tempest|s|bullough|The plays draw on humanist education and classical reading.
+boethius|ph|chaucer,dante|w|sep|Both engage the Consolation directly; Chaucer translated it.
+con-fortune-wheel|po|consolation-philosophy|w||Image made famous by Boethius.
+le-morte-darthur,mabinogion|hd|arthurian-legend|w|cambridge-arthur|Text within the Arthurian tradition.
+historia-regum|di|le-morte-darthur|s|cambridge-arthur|Geoffrey established the royal life of Arthur that later romance expanded.
+welsh-mythology|hd|arthurian-legend,mabinogion|s|cambridge-arthur,koch-celtic|Early Arthurian material appears in Welsh.
+beowulf|po|germanic-mythology|p||A Christian-era poem preserving older heroic legend.
+germanic-mythology|hd|norse-mythology|w|lindow|Norse myth is the best-attested branch of Germanic belief.
+norse-mythology|hd|poetic-edda,prose-edda,volsunga-saga|w|lindow,snorri-edda|Principal text recording the tradition.
+poetic-edda|di|prose-edda|w|snorri-edda|Snorri quotes the eddic poems.
+poetic-edda|hd|volsunga-saga|s|lindow|The saga paraphrases heroic lays.
+volsunga-saga|ss|nibelungenlied|w|lindow|Two tellings of a common heroic legend.
+christianity|ph|beowulf|s|tolkien-monsters|A Christian poet looking back at a pagan heroic past.
+christianity|ph|prose-edda|s|snorri-edda|Snorri frames the old gods from a Christian standpoint.
+irish-mythology|hd|tain,lebor-gabala|w|koch-celtic|Medieval text preserving the tradition.
+christianity|ph|lebor-gabala|s|koch-celtic|Irish history is fitted to a biblical framework.
+finnish-mythology|hd|kalevala|p||The epic is compiled from Finnish and Karelian oral poetry.
+romanticism-philosophy|ph|kalevala,faust-goethe,frankenstein|p||Product of the Romantic era's concerns.
+persian-mythology|hd|shahnameh|p||Ferdowsi versifies Iranian mythic history.
+zoroastrianism|ph|persian-mythology,shahnameh|p||Zoroastrian dualism shapes the Iranian mythic past.
+hindu-mythology|hd|mahabharata,ramayana|p||Central epics of the tradition.
+rigveda,upanishads|po|hinduism|w||Vedic literature.
+upanishads|ph|vedanta|w|sep|Vedanta interprets the Upanishads.
+hinduism|hd|buddhism|p||Buddhism arose in the same religious milieu and reinterpreted shared ideas.
+japanese-mythology|hd|kojiki|p||Records the tradition.
+maya-mythology|hd|popol-vuh|p||K'iche' text of Maya narrative.
+shinto|hd|japanese-mythology|p||Kami worship and the written myths are intertwined.
+
+# ===== philosophy =====
+presocratic-philosophy|hd|greek-philosophy|p||Earliest phase of the tradition.
+socrates|ph|plato|w|plato-republic|Plato's teacher and principal speaker.
+plato|ph|aristotle|w|sep|Aristotle studied at the Academy for twenty years.
+socrates|ph|cynicism-ancient,stoicism|s|sep|Later schools claimed Socratic descent.
+cynicism-ancient|ph|stoicism|s|sep|Zeno studied with the Cynic Crates.
+platonism|hd|neoplatonism|w|sep|Neoplatonism reinterprets Plato.
+neoplatonism|ph|augustine,hermeticism,sufism|s|sep|Neoplatonic ideas are traceable.
+neoplatonism|ph|islamic-philosophy|w|sep|Arabic translations of Plotinus circulated, partly under Aristotle's name.
+aristotelianism|ph|ibn-sina,ibn-rushd,thomas-aquinas|w|sep|Each worked explicitly with Aristotle.
+ibn-sina,ibn-rushd|ph|thomas-aquinas|w|sep|Aquinas cites and argues with both.
+epicureanism|ph|empiricism|p||Early modern atomism revived Epicurean ideas.
+stoicism|ph|renaissance-humanism,christianity|s|sep|Stoic ethics were widely read and absorbed.
+platonism|ph|christianity,gnosticism,renaissance-humanism|s|sep|Platonic concepts shaped later thought.
+gnosticism|ss|manichaeism|p||Shared late antique dualist currents.
+zoroastrianism|ph|manichaeism|s|sep|Mani drew on Iranian, Christian and Buddhist ideas.
+zoroastrianism|sc|judaism|p||Influence on ideas of angels and the end times is proposed and debated.
+medieval-theology|hd|scholasticism|p||Scholasticism is its university form.
+reformation|hd|enlightenment|i||Religious conflict formed part of the background.
+enlightenment|ph|french-revolution|s|sep|Revolutionaries invoked Enlightenment writers.
+rousseau|ph|romanticism-philosophy|s|sep|A recognised precursor.
+kant|ph|german-idealism,schopenhauer|w|sep|Explicit starting point.
+hegel|ph|marx|w|sep|Marx reworks Hegel's dialectic.
+schopenhauer|ph|nietzsche|w|sep|Nietzsche wrote of his early debt.
+schopenhauer|ph|nihilism|i||Often linked through pessimism.
+nietzsche|ph|existentialism,postmodernism,camus,jung|w|sep|Widely acknowledged by the recipients or their tradition.
+kierkegaard|ph|camus|s|sep|Camus engages him in The Myth of Sisyphus.
+freud|ph|jung,surrealism|w|sep|Acknowledged, with Jung later breaking away.
+jung|di|joseph-campbell|w|campbell-hero|Campbell uses Jungian ideas.
+james-frazer|di|joseph-campbell,hp-lovecraft|s|campbell-hero,joshi|The Golden Bough was read and cited.
+darwinism|ph|time-machine,war-of-the-worlds|p||Wells studied biology under T. H. Huxley.
+industrial-revolution|hd|arts-and-crafts,con-science-fiction|i||Both respond to mechanisation.
+machiavelli|ph|republicanism|s|sep|A central republican writer in the Discourses.
+confucianism|tp|stoicism|i||Both centre ethical cultivation; no contact is established.
+confucianism|ph|con-mandate|s|sep|Confucian thinkers, especially Mencius, developed the Mandate.
+buddhism|hd|con-zen|p||Zen is a Buddhist school.
+taoism|ph|con-zen|p||Chinese Chan developed in dialogue with Daoist thought.
+ecology|hd|environmentalism|p||Scientific basis of the movement.
+cybernetics|ph|cyberpunk-movement|p||The vocabulary of cyberspace grows from it.
+ibn-khaldun|sc|dune|x||Readers compare the desert-dynasty cycle; treat as a proposal.
+
+# ===== Shakespeare onward =====
+hamlet|ca|lion-king|p||The film-makers have described Hamlet as a model among others.
+hamlet|tp|lion-king|w||Uncle murders king and prince must return.
+king-lear|ca|ran|w|kurosawa-richie|Kurosawa's film is a recognised reworking, combined with Japanese legend.
+macbeth|ca|throne-of-blood|w|kurosawa-richie|Direct transposition to feudal Japan.
+tempest|ca|forbidden-planet|p||Widely recognised reworking.
+odyssey|ca|o-brother|p||The film credits Homer on screen.
+shakespeare|di|john-keats,goethe|p||Both wrote of their debt.
+shakespeare|di|grrm|s|martin-interviews|Martin has acknowledged Shakespeare's histories among his interests.
+richard-iii|tp|game-of-thrones|i||Usurpation and dynastic war; see Wars of the Roses for the documented source.
+macbeth|tp|dune,star-wars|i||Prophecy that helps create what it foretells.
+forbidden-planet|di|star-trek|s|roddenberry-hornblower|Often cited as a precursor in production accounts.
+paradise-lost|di|frankenstein|w|shelley-frankenstein|The creature reads it and the novel quotes it.
+paradise-lost|di|warhammer-40000|s|priestley-interviews|Designers have pointed to Milton for the rebellion of a favoured son.
+doctor-faustus|hd|faust-goethe|p||Both descend from the Faust legend.
+faust|po|doctor-faustus,faust-goethe|w||The work dramatises the legend.
+prometheus|di|frankenstein|w|shelley-frankenstein|The subtitle is The Modern Prometheus.
+golden-bough|di|cthulhu-stories|w|joshi|The story names Frazer's work.
+golden-bough|di|hero-thousand-faces|s|campbell-hero|Part of the comparative tradition Campbell works in.
+hero-thousand-faces|di|star-wars|w|lucas-moyers,rinzler|Lucas has credited Campbell, though the extent during the first draft is debated.
+joseph-campbell|di|george-lucas|w|lucas-moyers|Acknowledged mentor.
+
+# ===== Tolkien and fantasy =====
+norse-mythology|di|tolkien|w|tolkien-letters,carpenter|Tolkien read Old Norse and drew on it openly.
+poetic-edda|di|the-hobbit|w|shippey|Dwarf names are taken from the Völuspá.
+volsunga-saga|di|silmarillion|s|shippey,carpenter|The dragon-slaying of Túrin echoes Sigurd.
+beowulf|di|the-hobbit|w|tolkien-letters|Tolkien named Beowulf among his most valued sources.
+beowulf|di|lord-of-the-rings|s|shippey|Rohan draws heavily on Old English poetry.
+finnish-mythology|di|tolkien|w|tolkien-letters,carpenter|Tolkien credited the Kalevala with an early impulse.
+kalevala|di|silmarillion|w|tolkien-letters|The tale of Túrin began from Kullervo.
+christianity|ph|lord-of-the-rings|w|tolkien-letters|Tolkien called the work fundamentally religious and Catholic.
+catholicism|ph|tolkien|w|tolkien-letters,carpenter|His own faith.
+william-morris|di|tolkien|w|tolkien-letters|Tolkien noted Morris's romances as a debt.
+george-macdonald|di|tolkien,cs-lewis|s|carpenter,lewis-surprised|Both read him; Lewis called him his master.
+world-war-one|hd|lord-of-the-rings|p|tolkien-letters|Tolkien acknowledged some landscape memories while rejecting allegory.
+germanic-mythology|di|tolkien|s|shippey|His philological field.
+tolkien|di|cs-lewis|s|carpenter|Friends and mutual readers in the Inklings.
+cs-lewis|po|christianity|w|lewis-surprised|Christian apologist.
+christianity|ph|narnia|w|lewis-surprised|Lewis was open about its Christian character.
+norse-mythology|di|cs-lewis|w|lewis-surprised|Lewis records his youthful passion for northern myth.
+greek-mythology|di|narnia|p||Fauns, centaurs and Bacchus appear.
+king-of-elflands-daughter|di|ursula-le-guin|p||Le Guin praised Dunsany's prose in her essays.
+lord-dunsany|di|hp-lovecraft|w|lovecraft-supernatural,joshi|Lovecraft acknowledged a strong Dunsanian phase.
+edgar-allan-poe|di|hp-lovecraft,jules-verne|w|lovecraft-supernatural|Acknowledged admiration.
+gothic-literature|hd|frankenstein,dracula,cthulhu-stories|s|lovecraft-supernatural|Within or descended from the Gothic.
+gothic-architecture|va|gothic-literature|p||The genre takes its name and settings from medievalism.
+arthur-c-clarke|po|con-science-fiction|w||Science fiction author.
+con-vampire|hd|dracula|p||Draws on vampire folklore.
+dracula|di|castlevania|p||The series is built around Stoker's character.
+mary-shelley,jules-verne,hg-wells|po|con-science-fiction|s||A founding figure.
+last-and-first-men|di|childhoods-end|p||Clarke repeatedly praised Stapledon.
+war-of-the-worlds|di|con-science-fiction|p||Established the invasion story.
+middle-earth|di|dnd|s|peterson,gygax-appendix-n|Halflings and other elements are drawn from Tolkien, though Gygax downplayed the debt.
+three-hearts|di|dnd|w|gygax-appendix-n|Listed by Gygax; the source of the troll and of alignment ideas.
+dying-earth|di|dnd|w|gygax-appendix-n|Its spell memorisation shaped the magic system.
+conan|di|dnd|w|gygax-appendix-n|Listed in Appendix N.
+fritz-leiber,michael-moorcock,lord-dunsany,hp-lovecraft|di|dnd|w|gygax-appendix-n|Listed in Appendix N.
+three-hearts|di|michael-moorcock|w|moorcock-wizardry|Moorcock acknowledged Anderson for Law and Chaos.
+dying-earth|di|warhammer-40000|p|priestley-interviews|Part of the designers' reading.
+michael-moorcock|di|warhammer-fantasy,warhammer-40000|s|priestley-interviews|The Chaos symbol and cosmic struggle follow Moorcock.
+middle-earth|di|warhammer-fantasy|s|priestley-interviews|Elves, dwarfs and orcs follow the Tolkienian template.
+dnd|di|warhammer-fantasy|s|priestley-interviews|Grew from a miniatures market shaped by role-playing.
+warhammer-fantasy|hd|warhammer-40000|w|wh40k-rt|The science-fiction descendant of the fantasy game.
+dune|di|warhammer-40000|s|priestley-interviews|Imperium, navigators and a god-emperor echo Herbert.
+foundation|di|warhammer-40000|p||A decaying galactic empire preserving technology.
+canticle-leibowitz|sc|adeptus-mechanicus|p||Readers compare knowledge kept as sacred relic; direct use is not established here.
+roman-civilisation|va|imperium-of-man|s|priestley-interviews|Eagles, legions and Latin naming are visibly Roman.
+fall-of-rome|tp|imperium-of-man|i||An empire in long decline.
+byzantine-empire|va|imperium-of-man|p||Double-headed eagle and imperial theocracy.
+gothic-architecture|va|imperium-of-man|w|priestley-interviews|The setting's cathedral aesthetic is explicit.
+con-monasticism|va|space-marines|s|wh40k-rt|Chapters are modelled on monastic orders.
+christianity|va|imperium-of-man|p||Inquisition, saints and relics borrow church imagery.
+world-war-one|va|warhammer-40000|p||Trench warfare imagery.
+greek-underworld|sc|the-warp|x||Loose comparison only.
+alien|di|tyranids|p||Design resemblance commonly noted, especially in later miniatures.
+paradise-lost|tp|horus-heresy|w||A favoured son's rebellion.
+horus|sc|horus-heresy|p||The name matches an Egyptian god; the narrative role does not.
+egyptian-mythology|va|necrons|p||Egyptianising design is plain in the models.
+con-fair-folk|hd|aeldari|p||Space elves carried over from the fantasy game.
+middle-earth|di|orks|s|priestley-interviews|Orks descend from Tolkien's orcs by way of the fantasy game.
+middle-earth|di|elder-scrolls,warcraft,diablo,dragon-age|p||The genre template of elves, dwarves and orcs descends from Tolkien.
+dnd|di|elder-scrolls|s|bethesda-kirkbride|The developers' tabletop campaigns fed the setting.
+dnd|di|baldurs-gate|p||Licensed adaptation of the rules.
+dnd|di|final-fantasy|p||Early bestiary and class systems visibly follow it.
+dnd|di|dragon-age,warcraft|p||Shared role-playing conventions.
+warhammer-fantasy|di|warcraft|p||A frequently noted resemblance; accounts of licensing talks vary.
+diablo|tp|dark-souls|i||Gothic decay and demonic ruin.
+berserk|di|dark-souls,elden-ring|w|miyazaki-interviews|Miyazaki has named Berserk as an inspiration.
+fighting-fantasy|di|dark-souls|w|miyazaki-interviews|He has cited the gamebooks.
+grrm|di|elden-ring|w|miyazaki-interviews|Martin wrote the setting's mythic backstory.
+norse-mythology|va|elden-ring|p||World-tree imagery.
+arthurian-legend|di|dark-souls,elden-ring|p||Questing knights and broken kingship.
+zelda|di|dark-souls|p|miyazaki-interviews|Often cited for its world design.
+arthurian-legend|tp|zelda|i||A chosen youth and a sacred sword.
+dracula|tp|witcher|i||Monster hunting and ambiguous monstrosity.
+slavic-mythology|di|witcher|s|sapkowski-interviews|Some creatures and tales are Slavic, though the author stresses wider sources.
+arthurian-legend|di|witcher|w|sapkowski-interviews|Sapkowski wrote on Arthurian legend and weaves it into the saga.
+germanic-mythology|di|witcher|p||Fairy-tale sources, many from German collections.
+elric|tp|witcher|i||White-haired outsider swordsman; similarity is not proof of borrowing.
+irish-mythology|di|dnd,warcraft|p||Borrowed names and creatures.
+robert-e-howard|di|michael-moorcock,fritz-leiber|p|moorcock-wizardry|Within the genre Howard established.
+hp-lovecraft|di|robert-e-howard|w|howard-letters|A long correspondence and shared mythos elements.
+celtic-mythology|di|conan|s|howard-letters|Howard's interest in Celtic peoples shapes the Cimmerians.
+conan|po|con-sword-sorcery|w||Defining work of the genre.
+elric|po|con-sword-sorcery|w||Major later example.
+elric|tp|conan|i||Moorcock framed Elric partly as an inversion of the barbarian.
+con-law-chaos|po|three-hearts|w||Central conflict of the novel.
+accursed-kings|di|game-of-thrones|w|martin-interviews|Martin calls Druon's series a model.
+wars-of-the-roses|di|game-of-thrones|w|martin-interviews|Acknowledged historical inspiration.
+lord-of-the-rings|di|game-of-thrones|w|martin-interviews|Martin credits Tolkien.
+byzantine-empire|sc|game-of-thrones|x||Proposed analogues for some cities.
+norman-conquest|tp|game-of-thrones|i||Conquest reshaping a kingdom.
+lord-of-the-rings|di|con-high-fantasy|p||Its success created the mass market.
+narnia,earthsea|po|con-high-fantasy|w||Major work of the genre.
+tolkien|cr|con-secondary-world|w|tolkien-fairy|Coined the term in this sense.
+earthsea|tp|middle-earth|i||Invented worlds with deep naming traditions.
+con-true-name|po|earthsea|w||The basis of its magic.
+taoism|ph|earthsea|p||Le Guin's interest in Daoism is documented; she produced a version of the Tao Te Ching.
+ursula-le-guin|di|neil-gaiman|p|gaiman-intro|Named among authors Gaiman admired.
+cs-lewis,roger-zelazny|di|neil-gaiman|w|gaiman-intro|Acknowledged.
+norse-mythology|di|american-gods,sandman,marvel-thor,god-of-war|w|gaiman-intro,lindow|Draws explicitly on Norse figures.
+greek-mythology|di|sandman,god-of-war|p||Explicit use of Greek figures.
+egyptian-mythology|di|american-gods,stargate|p||Explicit use of Egyptian gods.
+anansi|ca|american-gods|w|gaiman-intro|Appears as a character.
+terry-pratchett|di|neil-gaiman|p|gaiman-intro|Collaborators on Good Omens.
+lord-of-the-rings,conan,hp-lovecraft,shakespeare|di|discworld|p||Discworld openly parodies these.
+hindu-mythology,buddhism|di|lord-of-light|w|zelazny-light|The novel's characters take these roles.
+
+# ===== science fiction =====
+decline-and-fall|di|foundation|w|asimov-memoir|Asimov said the idea came while discussing Gibbon.
+fall-of-rome|hd|foundation|w|asimov-memoir|The empire's fall is the model.
+positivism|tp|psychohistory|i||A science of society with predictive aims.
+marxism|sc|psychohistory|x||Asimov did not endorse this reading.
+foundation|tp|dune|w|herbert-genesis|Both ask whether history can be steered; many read Dune as answering Foundation.
+foundation|di|dune|p||Proposed as a deliberate counterpoint.
+foundation|di|star-wars|p||Galactic empire and capital-planet imagery.
+islam|di|dune|w|herbert-mcnelly|Herbert drew deliberately on Islamic history, vocabulary and ideas.
+bedouin-culture|di|fremen|s|herbert-mcnelly,brian-herbert|Desert life and language informed the Fremen.
+con-jihad|di|butlerian-jihad|s|herbert-mcnelly|The term is deliberately used.
+sabres-of-paradise|di|dune|s|collins-sabres|Phrases and names can be traced to Blanch.
+imam-shamil|hd|sabres-of-paradise|p||Subject of the book.
+te-lawrence|di|paul-atreides|p|herbert-mcnelly|A frequently drawn parallel that Herbert's themes invite.
+seven-pillars|sc|dune|p||Widely proposed model.
+arab-revolt|tp|dune|s||Outsider leading a desert rising.
+muhammad-ahmad|tp|paul-atreides|i||A desert messianic movement.
+ecology|ph|dune|w|herbert-genesis|The book began from a study of dune stabilisation.
+environmentalism|ph|dune|w|herbert-genesis|Herbert framed it in ecological terms.
+feudalism|ph|dune-imperium|s|herbert-mcnelly|Great houses and fiefs.
+imperialism-idea|ph|dune|s|herbert-genesis|Extraction from a colonised world.
+con-messianism|di|dune|w|herbert-genesis|A warning about charismatic saviours.
+zoroastrianism,buddhism|di|dune|p|herbert-mcnelly|In-world scripture blends named religions.
+con-zen|di|bene-gesserit|s|brian-herbert|Herbert's interest in Zen is documented.
+alan-watts|di|frank-herbert|s|brian-herbert|Herbert knew Watts.
+jung|ph|frank-herbert|s|brian-herbert|Herbert studied Jungian ideas.
+oresteia|tp|dune|i||The house of Atreides takes its name from the Atreidae.
+greek-mythology|di|paul-atreides|w|brian-herbert|The family name claims descent from Atreus.
+catholicism|sc|bene-gesserit|p||Readers link the sisterhood to religious orders.
+flash-gordon|di|star-wars|w|rinzler|Lucas wanted the serials and then made his own.
+hidden-fortress|di|star-wars|w|rinzler,lucas-moyers|Lucas acknowledged the two-commoners viewpoint.
+akira-kurosawa|di|george-lucas|w|rinzler|Acknowledged admiration.
+con-samurai|va|jedi|s|rinzler|Costume and sword style.
+dune|di|star-wars|s|rinzler|Spice and desert elements in early drafts; Herbert noted resemblances.
+world-war-two|va|galactic-empire-sw|s|rinzler|Uniforms and dogfight footage drew on the war.
+fall-of-rome,roman-republic-end|di|old-republic|s|lucas-moyers|Lucas has described the republic-to-empire pattern.
+taoism,con-zen|ph|the-force|p||A frequent comparison; Lucas has spoken of drawing on many traditions.
+metropolis|va|star-wars,blade-runner|s|rinzler,dick-bladerunner|C-3PO's design and the city imagery.
+christianity|tp|darth-vader|i||Redemption at the end.
+jedi|tp|space-marines|i||Sworn orders, very different in ethos.
+star-wars|di|battlestar-galactica,mass-effect|p||Visible genre influence.
+dune|tp|star-wars|i||Desert world, hidden heritage, empire.
+dune|tp|warhammer-40000|w||Feudal empire and forbidden thinking machines.
+canterbury-tales|di|hyperion|w|simmons-hyperion|Pilgrims tell tales on the way.
+john-keats|di|hyperion|w|simmons-hyperion|Title and characters come from Keats.
+con-robot|po|technocore|i||Artificial minds.
+do-androids-dream|ca|blade-runner|w|dick-bladerunner|Film adaptation.
+blade-runner|va|cyberpunk-2020,ghost-in-the-shell,neuromancer|p|gibson-interview|Gibson said he saw it while writing and feared comparison; no borrowing into the novel.
+neuromancer|di|cyberpunk-2020|p||Named inspiration for the game.
+neuromancer|di|the-matrix|s|matrix-making|The word and concept of the matrix.
+ghost-in-the-shell|di|the-matrix|w|matrix-making|The directors showed it as a model.
+baudrillard|ph|the-matrix|w|matrix-making|His book appears on screen; he disputed the film's reading.
+republic-plato|tp|the-matrix|s||The allegory of the cave is the standard comparison.
+gnosticism|tp|the-matrix|i||A false world and saving knowledge.
+con-zen,buddhism|ph|the-matrix|p|matrix-making|Visible motifs of awakening.
+christianity|va|the-matrix|s|matrix-making|Messianic naming and imagery.
+cyberpunk-movement|po|neuromancer|w||Founding novel.
+frankenstein|di|con-robot|p||The archetype of the made being.
+con-robot|po|do-androids-dream,terminator|i||Made beings.
+terminator|tp|the-matrix|i||War with machines.
+butlerian-jihad|tp|battlestar-galactica|i||Humanity against its machines.
+butlerian-jihad|tp|terminator|i||Revolt concerning thinking machines.
+mountains-of-madness|di|alien|p|alien-making|Often compared; the writers acknowledged Lovecraftian mood.
+hp-lovecraft|di|hr-giger|p||Giger named his collection Necronomicon.
+hr-giger|va|alien|w|alien-making|Designed the creature.
+hp-lovecraft|di|mass-effect|p|bioware-hudson|Cosmic-horror antagonists.
+cthulhu-stories,mountains-of-madness|po|con-cosmic-horror|w||Defining tale.
+star-trek,dune|di|mass-effect|p|bioware-hudson|Genre antecedents.
+odyssey|tp|star-trek|i||Voyage and return.
+greek-mythology|tp|battlestar-galactica|w||Names of the Twelve Colonies and gods.
+aeneid|tp|battlestar-galactica|w|moore-bsg|Refugees seeking a promised home.
+world-war-two|hd|foundation|i||Written during the war.
+cold-war|hd|terminator,do-androids-dream,canticle-leibowitz|p||Nuclear-age anxieties.
+space-race|hd|star-trek|p||Contemporary context.
+cold-war|hd|babylon-5|i||Diplomacy among rival powers.
+lord-of-the-rings|di|babylon-5|p||Its creator has acknowledged Tolkien echoes.
+arthurian-legend|di|babylon-5,destiny,final-fantasy|p||Named or visible Arthurian motifs.
+bible|di|halo|p||Names such as Covenant, Ark and Flood are biblical.
+dune,middle-earth|tp|halo|i||Religious empire and ancient relics.
+star-wars,warhammer-40000|tp|destiny|i||Mythic space fantasy.
+destiny|tp|hyperion|x||Speculative resemblance raised by readers.
+warhammer-40000|tp|warframe|i||Armoured warriors in a ruined empire.
+dune|tp|warframe|x||Speculative.
+egyptian-mythology|tp|warframe|x||Speculative naming echoes.
+norse-mythology|tp|mass-effect|i||Cyclical doom.
+expanse|tp|foundation|i||Politics at scale.
+world-war-two|hd|expanse|x||Speculative.
+castlevania|po|gothic-literature|i||Gothic idiom.
+dnd|di|diablo|p||Role-playing inheritance.
+christianity|va|diablo|p||Heaven and hell imagery.
+japanese-mythology,shinto|di|final-fantasy,zelda|p||Recurring creatures and shrines; specifics vary by title.
+hindu-mythology,norse-mythology|di|final-fantasy|p||Named summons and weapons come from these traditions.
+greek-mythology|di|final-fantasy,castlevania|p||Creatures and names are borrowed.
+greek-mythology|tp|con-superhero|i||Figures of exceptional power; creators drew variously on myth.
+heracles|tp|con-superhero|i||A frequent comparison.
+oedipus-rex|tp|batman|i||Loss and identity; not an established influence.
+con-classical-tragedy|tp|con-superhero|i||Fatal flaw and public consequence.
+batman|po|con-superhero|w||Major character.
+marvel-thor|po|con-superhero|w||Comics hero.
+thor|ca|marvel-thor|p||A modern reinvention that departs widely from the sources.
+con-classical-tragedy|po|poetics,oresteia,oedipus-rex|w|aristotle-poetics|Core work or theory of classical tragedy.
+con-classical-tragedy|di|hamlet|s|bullough|Transmitted largely through Seneca.
+
+# ===== symbols and concepts =====
+con-world-tree|po|yggdrasil|w||Yggdrasil is the best-known example.
+con-ring-of-power|po|volsunga-saga|w||The cursed ring Andvaranaut.
+volsunga-saga|tp|lord-of-the-rings|s|shippey|A ring motif Tolkien knew; he rejected simple derivation from Wagner.
+volsunga-saga|di|con-broken-sword|p||Sigurd's sword is reforged from fragments.
+volsunga-saga|di|aragorn|p|shippey|The reforged sword motif.
+plato|di|con-ring-of-power|x||The ring of Gyges in Republic is a parallel, not a proven source.
+con-god-king|tp|emperor-of-mankind,leto-ii,augustus|s||Rule presented as divine.
+con-imperium|po|roman-civilisation|w|oed-imperium|A Roman legal and political concept.
+con-imperium|di|imperium-of-man,dune-imperium|s|oed-imperium|The fictional names take up the Latin word.
+augustus|po|roman-civilisation|w||First emperor.
+aeneid|ph|augustus|s|virgil-aeneid|Written under Augustus and celebrating his line.
+con-messianism|po|judaism,christianity|w||Central in different forms.
+con-mahdi|tp|con-messianism|s||A related but distinct expectation.
+con-mahdi|di|paul-atreides|s|herbert-mcnelly|The Fremen use the title Mahdi.
+con-mahdi|po|muhammad-ahmad|w||He claimed the title.
+con-orientalism|ph|dune|i||A lens for critical reading, published after the novel.
+con-knighthood|po|arthurian-legend|w|cambridge-arthur|Romance ideal.
+con-dualism|po|zoroastrianism,manichaeism|w||Defining feature.
+crusades|hd|song-of-roland|p||Composed in the age of the First Crusade, about an earlier battle.
+medieval-europe|hd|gothic-architecture,song-of-roland|p||Product of the period.
+pre-raphaelites|di|arts-and-crafts|p||Shared circle including Morris.
+pre-raphaelites|va|arthurian-legend|p||Arthurian subjects revived in painting.
+new-wave-sf|po|michael-moorcock|w|moorcock-wizardry|As editor of New Worlds.
+japanese-anime|va|ghost-in-the-shell|p||The medium of the film.
+surrealism|va|hr-giger|p||Giger's work follows surrealist methods.
+con-space-opera|po|star-wars,flash-gordon,foundation|w||Within the genre.
+space-marines|po|con-space-opera|i||Military science fiction element.
+con-monomyth-critique|ph|str-heros-journey|p||Scholars object to the pattern's selectivity.
+
+# ===== archetypes (analytical, not influence) =====
+heracles,perseus-hero,theseus,jason,achilles,beowulf-hero,sigurd,cu-chulainn,rama,gilgamesh,maui|as|arc-hero|i||Read as a hero figure; each tradition defines heroism differently.
+elric,batman,conan|as|arc-antihero|i||A protagonist at odds with conventional virtue.
+loki,hermes,anansi,maui,prometheus,odysseus|as|arc-trickster|i||Uses cunning and crosses boundaries; their moral standing differs greatly.
+merlin,gandalf|as|arc-mentor|i||Guides the hero and then stands aside.
+emperor-of-mankind,leto-ii,cronus,galactic-empire-sw|as|arc-tyrant|i||Concentrated, unaccountable rule.
+richard-iii,macbeth,set-god,cronus,zeus|as|arc-usurper|i||Takes power from its holder.
+cronus,king-lear,macbeth,king-arthur,elric|as|arc-fallen-king|i||A ruler brought low; causes differ in each case.
+odin|as|arc-fallen-king|x||A doomed ruler, though his fall is not moral failure.
+aragorn|as|arc-fallen-king|i||A contrast case: restoration after a long-fallen line.
+leto-ii,emperor-of-mankind|as|arc-fallen-king|p||A ruler whose design ends in his undoing or entombment.
+paul-atreides,kwisatz-haderach,darth-vader,aragorn,king-arthur|as|arc-chosen-one|i||Marked out by prophecy or lineage.
+leto-ii,rama,baldr|as|arc-sacrificial-hero|p||Gives up self, or is lost, for a larger order.
+utnapishtim,emperor-of-mankind,leto-ii,con-vampire|as|arc-immortal|i||Stands outside ordinary death.
+paul-atreides,zarathustra,merlin|as|arc-prophet|i||Claims or is credited with foresight.
+odysseus,gandalf,conan,odin,aeneas|as|arc-wanderer|i||Defined by journeying.
+elric,oedipus,enkidu|as|arc-outcast|i||Set apart from the community.
+prometheus,paradise-lost,the-matrix,star-wars|as|arc-rebel|i||Defiance of an established order.
+loki,horus-heresy,darth-vader|as|arc-traitor|i||Breaks a bond of trust.
+thor,space-marines,jedi,cu-chulainn|as|arc-guardian|i||Defends a people or threshold.
+osiris,baldr,dionysus|as|arc-dying-god|i|frazer-bough|Grouped by Frazer; the category is disputed and the cases differ.
+
+star-wars,the-matrix,lord-of-the-rings,odyssey|as|str-heros-journey|i|campbell-hero|Often read through Campbell's model.
+macbeth,oedipus-rex,othello,king-lear,darth-vader|as|str-tragic-fall|i||A great figure's ruin.
+oresteia,hamlet,achilles,god-of-war|as|str-revenge|i||Vengeance drives the action.
+aeneid,romulus-remus,kojiki,popol-vuh,shahnameh,lebor-gabala|as|str-founding-myth|s||Explains origins of a people or order.
+ragnarok,warhammer-40000,dark-souls,canticle-leibowitz|as|str-apocalypse|i||A world ending or ended.
+atrahasis,epic-of-gilgamesh,book-of-genesis,great-flood|as|str-great-flood|w||Contains a flood narrative.
+orpheus,odysseus,aeneas,gilgamesh,ishtar,divine-comedy|as|str-descent|s||A journey among the dead or toward them.
+aragorn,king-arthur,odyssey|as|str-return-of-king|i||A rightful ruler's return, achieved or awaited.
+oedipus,macbeth,paul-atreides,darth-vader,romulus-remus|as|str-prophecy|i||Foretelling shapes action.
+richard-iii,macbeth,set-god|as|str-usurper-rise|i||Seizure of power and its consequences.
+hindu-mythology,aztec-mythology,mass-effect,dark-souls|as|str-cycle-of-ages|s||Time as recurring ages or cycles.
+song-of-roland,ragnarok|as|str-last-stand|i||Fighting without hope.
+canterbury-tales,one-thousand-nights,hyperion|as|str-frame-tale|w||Uses a frame structure.
+theogony,enuma-elish,hittite-mythology|as|str-succession-myth|w|west-helicon|Generational struggle among gods.
+enuma-elish,theogony,book-of-genesis,popol-vuh,kojiki,sky-woman,silmarillion|as|str-creation|w||Contains a creation account.
+marduk,thor,zeus,sigurd|as|str-dragon-slaying|s||Combat with a monster or sea power.
+
+greek-mythology,norse-mythology,warhammer-40000,enuma-elish|as|thm-order-chaos|i||Order set against dissolution.
+epic-of-gilgamesh,enkidu,conan,witcher|as|thm-civilisation-wilderness|i||City and wild set against each other.
+epic-of-gilgamesh,lord-of-the-rings,leto-ii,dark-souls|as|thm-mortality|i||Death and its refusal.
+oedipus-rex,macbeth,dune,foundation,the-matrix,destiny|as|thm-fate|i||Choice against foretelling.
+macbeth,the-prince,dune,lord-of-the-rings,game-of-thrones|as|thm-power-corruption|i||What power does to those who seek or hold it.
+dune,imperium-of-man,canticle-leibowitz|as|thm-religious-authority|i||Control of the sacred.
+star-wars,foundation,dune,expanse|as|thm-empire-rebellion|i||Centre and resistance.
+shiva,popol-vuh,silmarillion|as|thm-creation-destruction|i||Making and unmaking.
+lord-of-the-rings,narnia,star-wars|as|thm-redemption|s||Loss that restores.
+frankenstein,butlerian-jihad,terminator,the-matrix,cyberpunk-2020|as|thm-humanity-technology|s||Humanity and its machines.
+paradise-lost,lord-of-the-rings,diablo,earthsea|as|thm-evil|i||Inquiry into evil.
+macbeth,julius-caesar-play,game-of-thrones|as|thm-ambition|i||The drive to rise.
+othello,julius-caesar-play,horus-heresy|as|thm-betrayal|i||Broken loyalty.
+hamlet,oresteia,god-of-war|as|thm-revenge|s||Retaliation and justice.
+king-lear,hamlet,cthulhu-stories|as|thm-madness|i||The mind under strain.
+othello|as|thm-jealousy|w||The central passion of the play.
+richard-iii,henry-v,hamlet,shahnameh,game-of-thrones|as|thm-legitimacy|i||Who may rule.
+macbeth,othello,dracula|as|thm-moral-corruption|i||Decay of conscience.
+hamlet,othello,achilles,darth-vader|as|thm-tragic-hero|i||Greatness with ruin.
+odyssey,aeneid,ramayana,silmarillion|as|thm-exile|s||Loss of home and return or refounding.
+epic-of-gilgamesh,iliad,lord-of-the-rings|as|thm-friendship|i||Bonds under ordeal.
+doctor-faustus,frankenstein,cthulhu-stories,book-of-genesis|as|thm-knowledge|i||Knowledge with a price.
+republic-plato,the-matrix,do-androids-dream|as|thm-simulation|s||Doubt about appearances.
+do-androids-dream,blade-runner,frankenstein,ghost-in-the-shell,mass-effect|as|thm-personhood|s||Whether a made mind is a someone.
+dune,earthsea|as|thm-ecology|s||Living systems and stewardship.
+decline-and-fall,foundation,warhammer-40000,lord-of-the-rings,dark-souls|as|thm-decline|i||Fading greatness.
+cthulhu-stories,alien|as|thm-cosmic-insignificance|s||Humanity dwarfed by the indifferent.
+
+egyptian-afterlife|tp|christian-hell|i||Both involve judgement; destinies and theology differ.
+greek-underworld|tp|hel-realm|i||Largely neutral realms of the dead, developed independently.
+greek-underworld|hd|christian-hell|p||Greek vocabulary such as Hades was used in Christian texts.
+naraka|tp|christian-hell|i||Punishment realms; Naraka is temporary.
+duat|tp|greek-underworld|i||Otherworld geographies with very different purposes.
+great-flood|tp|mahabharata|i||The Manu flood story appears among Indian flood traditions.
+popol-vuh|tp|book-of-genesis|i||Independent creation and destruction accounts.
+sky-woman|tp|kojiki|i||Independent stories of land formed on primordial waters.
+maui|tp|loki|i||Tricksters of unrelated traditions.
+anansi|tp|hermes|i||Unrelated traditions with a cunning figure.
+quetzalcoatl|tp|prometheus|i||Givers of benefits to humanity, independently conceived.
+cu-chulainn|tp|achilles|i||Short glorious life; no influence established.
+yoruba-tradition|tp|greek-mythology|i||Pantheons with specialised powers, independently developed.
+dine-tradition|tp|hinduism|i||Both speak of successive worlds, independently.
+inuit-mythology|tp|polynesian-mythology|i||Sea-centred traditions, unconnected.
+chinese-mythology|tp|atrahasis|i||Independent flood narratives with different emphasis.
+chinese-mythology|po|con-mandate|i||Sage-king stories and legitimacy.
+legalism|tp|the-prince|i||Unsentimental statecraft, with no contact.
+oedipus,oedipus-rex,macbeth|as|con-oracle|i||Action turns on a prophetic voice.
+theseus|as|con-labyrinth|w||Theseus enters the labyrinth of Crete.
+le-morte-darthur,arthurian-legend|as|con-holy-grail|w|cambridge-arthur|The Grail quest is a major strand.
+beowulf,sigurd,volsunga-saga,the-hobbit,game-of-thrones|as|con-dragon|w||A dragon is central to the story.
+theogony,metamorphoses|as|con-golden-age|w|hesiod-theogony,ovid-met|Classical accounts of declining ages belong to Hesiod and Ovid.
+greek-mythology,japanese-mythology,hindu-mythology,judaism|as|con-sacred-mountain|i||Sacred mountains appear independently.
+enkidu,frankenstein,fighting-fantasy,dracula|as|con-double|i||A figure read as mirroring another.
+odyssey,lord-of-the-rings,ramayana,zelda|as|con-quest|i||Organised around a journey with a goal.
+judaism,book-of-genesis,halo|as|con-covenant|w||Uses the idea or the name.
+ancient-egypt|po|egyptian-mythology|w||The civilisation whose religion this is.
+sumer|po|sumerian-mythology|w||The civilisation whose myths these are.
+babylonia|po|babylonian-mythology|w||The civilisation whose myths these are.
+achaemenid-persia|po|zoroastrianism|p||Achaemenid kings invoke Ahura Mazda; how far they were Zoroastrian is debated.
+islamic-caliphates|po|islam|w||States of the Islamic world.
+viking-age-scandinavia|po|norse-mythology|s|lindow|The last era in which the old religion was widely practised.
+euripides|po|con-classical-tragedy|w||One of the three great Athenian tragedians.
+quran|po|islam|w||Scripture of the tradition.
+doctor-who|po|con-science-fiction|w||Long-running science fiction.
+skepticism|po|greek-philosophy|w||A Hellenistic school.
+rationalism,utilitarianism|po|political-philosophy|p||Its thinkers contributed to political thought.
